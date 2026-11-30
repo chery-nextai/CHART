@@ -63,7 +63,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--corpus", default="corpus.json", help="语料文件名")
     p.add_argument("--index-prefix", required=True,
                    help="索引前缀，例如 ao_pharmaceuticals_p2313。"
-                        "文本索引=%s_text_embedding_v2_{backend}，图像=%s_image_embedding_v2_{backend}")
+                        "文本索引={prefix}_text_embedding_v2_{backend}，"
+                        "图像={prefix}_image_embedding_v2_{backend}")
     p.add_argument("--backend", default=None, choices=BACKEND_CHOICES,
                    help="只建单个后端（子进程模式使用）")
     p.add_argument("--backends", default="jina_nano,jina_small,qwen3_vl_2b",
@@ -91,7 +92,8 @@ def resolve_prefixes(args: argparse.Namespace) -> tuple[str, str]:
         raise SystemExit(f"[拒绝] 前缀过短、易碰撞：{prefix!r}")
     if args.limit_pages:
         prefix = f"{prefix}_smoke{args.limit_pages}"
-    return f"{prefix}_text_embedding_v2", f"{prefix}_image_embedding_v2"
+    text_prefix = prefix if args.chunk_size == 512 else f"{prefix}_c{args.chunk_size}"
+    return f"{text_prefix}_text_embedding_v2", f"{prefix}_image_embedding_v2"
 
 
 # --------------------------------------------------------------------------- #

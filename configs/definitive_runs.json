@@ -11,6 +11,26 @@
     "redundancy_mode": "scale",
     "scales": {
       "support": [
+        "supported",
+        "insufficient",
+        "conflict"
+      ],
+      "redundancy": [
+        "all_distinct",
+        "mostly_distinct",
+        "half_repeated",
+        "mostly_repeated"
+      ]
+    },
+    "fingerprint_schema": "jev_ao_dual_support_plus_redundancy_qwen37_image_facts",
+    "fingerprint_excludes": [
+      "gamma",
+      "mode",
+      "image_facts"
+    ],
+    "note": "请求指纹只含 fingerprint_schema 与 state，不含判题 URL/模型名；换后端必须换 schema tag",
+    "historical_metadata_scale_labels": {
+      "support": [
         "fully",
         "partially",
         "not"
@@ -22,13 +42,13 @@
         "mostly"
       ]
     },
-    "fingerprint_schema": "jev_ao_dual_support_plus_redundancy_qwen37_image_facts",
-    "fingerprint_excludes": [
-      "gamma",
-      "mode",
-      "image_facts"
-    ],
-    "note": "请求指纹只含 fingerprint_schema 与 state，不含判题 URL/模型名；换后端必须换 schema tag"
+    "redundancy_weights": {
+      "all_distinct": 0,
+      "mostly_distinct": 0.25,
+      "half_repeated": 0.5,
+      "mostly_repeated": 1
+    },
+    "scale_metadata_note": "The scales and weights above describe the question definitions in chart/pipeline/rds_reward.py and the submitted paper. The old configuration labels are retained separately as historical metadata. These metadata fields do not configure runtime judging or alter recorded scores. The archive does not contain the original per-request judge responses and therefore cannot independently certify their historical prompt/schema equivalence."
   },
   "search": {
     "space_version": "memory_v2_absolute_scope_rrf_embedding_chunk_v1",
@@ -70,7 +90,6 @@
     "rounds": 26,
     "policies": [
       "jit",
-      "jit_no_rules",
       "random",
       "llm",
       "coordinate_descent",
@@ -93,7 +112,7 @@
     {
       "run_id": "20261103_jev_ao_chunk_single_techslides_screened50_from_200_rep6_nocache",
       "dataset": "techslides",
-      "qa_file": "datasets/ao_ready_v1_subsets/techslides/qa_screened50_from_200.json",
+      "qa_file": "datasets/ao_ready_v1_subsets/techslides/qa_screened50.json",
       "qa_size": 50,
       "corpus_pages": 1963,
       "index_prefix": "chart_ao_techslides_b86435175991_handoff_v1",
@@ -124,7 +143,7 @@
     {
       "run_id": "20261103_jev_ao_chunk_single_pharma_screened50_from_200_rep6_nocache",
       "dataset": "pharmaceuticals",
-      "qa_file": "datasets/ao_ready_v1_subsets/pharmaceuticals/qa_screened50_from_200.json",
+      "qa_file": "datasets/ao_ready_v1_subsets/pharmaceuticals/qa_screened50.json",
       "qa_size": 50,
       "corpus_pages": 2313,
       "index_prefix": "aoexplore_pharmaceuticals_p2313",
@@ -155,7 +174,7 @@
     {
       "run_id": "20261103_jev_ao_chunk_single_finance_en_q50_rep6_nocache",
       "dataset": "finance_en",
-      "qa_file": "datasets/ao_ready_v1_subsets/finance_en/qa_screened50_from_179.json",
+      "qa_file": "datasets/ao_ready_v1_subsets/finance_en/qa_screened50.json",
       "qa_size": 50,
       "corpus_pages": 2942,
       "index_prefix": "chart_ao_finance_en_b36d2b08b6fc_handoff_v1",

@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# CHART 定版搜索：一个知识库 × 六个策略 × 20 个 seed × 30 次评估。
+# CHART 定版搜索：一个知识库 × 五个策略 × 20 个 seed × 30 次评估。
 # 奖励口径固定为 RDS（双题复合：support 三档 + redundancy 四档，γ=0.5，scale 归一）。
 #
 # 用法：
 #   DATASET=techslides bash scripts/run_search.sh                        # 续跑（已完成的 seed/策略自动跳过）
-#   DATASET=finance_en STRATEGIES=jit_no_rules bash scripts/run_search.sh # 只跑部分策略
+#   DATASET=finance_en STRATEGIES=jit bash scripts/run_search.sh # 只跑部分策略
 #   DATASET=pharmaceuticals VISION_FROM=<run_id> bash scripts/run_search.sh # 复用已有图像转写
 #
 # DATASET ∈ techslides | pharmaceuticals | finance_en
@@ -55,24 +55,24 @@ export PYTHON="${PYTHON:-python3}"
 # ── 定版参数（三个知识库，20 个 seed 完全一致）─────────────────────────────────
 REPEATS="${REPEATS:-20}"
 SEED="${SEED:-67}"
-STRATEGIES="${STRATEGIES:-}"          # 留空 = 六个策略全跑
+STRATEGIES="${STRATEGIES:-}"          # 留空 = 五个策略全跑
 QA_SUBDIR="${QA_SUBDIR:-ao_ready_v1_subsets}"
 case "$DATASET" in
   techslides)
     RUN_ID="${RUN_ID:-20261103_jev_ao_chunk_single_techslides_screened50_from_200_rep6_nocache}"
-    QA_FILE="${QA_FILE:-$ROOT/datasets/$QA_SUBDIR/techslides/qa_screened50_from_200.json}"
+    QA_FILE="${QA_FILE:-$ROOT/datasets/$QA_SUBDIR/techslides/qa_screened50.json}"
     ES_URL="${ES_URL:-${AO_EXPLORE_ES_URL:-http://127.0.0.1:29200}}"
     INITIAL_SEED_OFFSETS="${INITIAL_SEED_OFFSETS:-0,1,2,3,4,5,-67,-66,-65,-25,710,1957,56,-54,32,33,247,8,9,13}"
     ;;
   pharmaceuticals)
     RUN_ID="${RUN_ID:-20261103_jev_ao_chunk_single_pharma_screened50_from_200_rep6_nocache}"
-    QA_FILE="${QA_FILE:-$ROOT/datasets/$QA_SUBDIR/pharmaceuticals/qa_screened50_from_200.json}"
+    QA_FILE="${QA_FILE:-$ROOT/datasets/$QA_SUBDIR/pharmaceuticals/qa_screened50.json}"
     ES_URL="${ES_URL:-${AO_EXPLORE_ES_URL:-http://127.0.0.1:19200}}"
     INITIAL_SEED_OFFSETS="${INITIAL_SEED_OFFSETS:-0,1,2,3,4,5,-67,-66,-65,-25,710,1957,56,-54,32,33,247,8,9,13}"
     ;;
   finance_en)
     RUN_ID="${RUN_ID:-20261103_jev_ao_chunk_single_finance_en_q50_rep6_nocache}"
-    QA_FILE="${QA_FILE:-$ROOT/datasets/$QA_SUBDIR/finance_en/qa_screened50_from_179.json}"
+    QA_FILE="${QA_FILE:-$ROOT/datasets/$QA_SUBDIR/finance_en/qa_screened50.json}"
     ES_URL="${ES_URL:-${AO_EXPLORE_ES_URL:-http://127.0.0.1:29200}}"
     INITIAL_SEED_OFFSETS="${INITIAL_SEED_OFFSETS:-0,1,2,3,4,5,8,9,13,-67,-66,-65,-25,710,1957,56,-54,32,33,247}"
     ;;

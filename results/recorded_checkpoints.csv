@@ -1,0 +1,1501 @@
+dataset,seed,method,evaluations,best_so_far_rds
+pharmaceuticals,67,CHART,10,0.6891214999999999
+pharmaceuticals,68,CHART,10,0.6842085
+pharmaceuticals,69,CHART,10,0.683449
+pharmaceuticals,70,CHART,10,0.6842085
+pharmaceuticals,71,CHART,10,0.6891214999999999
+pharmaceuticals,72,CHART,10,0.68679475
+pharmaceuticals,0,CHART,10,0.6969292500000001
+pharmaceuticals,1,CHART,10,0.6881684999999998
+pharmaceuticals,2,CHART,10,0.6829832499999999
+pharmaceuticals,42,CHART,10,0.6969292500000001
+pharmaceuticals,777,CHART,10,0.6881684999999998
+pharmaceuticals,2024,CHART,10,0.6891214999999999
+pharmaceuticals,123,CHART,10,0.683449
+pharmaceuticals,13,CHART,10,0.683449
+pharmaceuticals,99,CHART,10,0.68679475
+pharmaceuticals,100,CHART,10,0.68949125
+pharmaceuticals,314,CHART,10,0.68949125
+pharmaceuticals,75,CHART,10,0.68679475
+pharmaceuticals,76,CHART,10,0.68679475
+pharmaceuticals,80,CHART,10,0.6969292500000001
+pharmaceuticals,67,CHART,15,0.6891214999999999
+pharmaceuticals,68,CHART,15,0.6842085
+pharmaceuticals,69,CHART,15,0.6881684999999998
+pharmaceuticals,70,CHART,15,0.6842085
+pharmaceuticals,71,CHART,15,0.6969292500000001
+pharmaceuticals,72,CHART,15,0.68679475
+pharmaceuticals,0,CHART,15,0.6969292500000001
+pharmaceuticals,1,CHART,15,0.6881684999999998
+pharmaceuticals,2,CHART,15,0.6829832499999999
+pharmaceuticals,42,CHART,15,0.6969292500000001
+pharmaceuticals,777,CHART,15,0.6881684999999998
+pharmaceuticals,2024,CHART,15,0.6891214999999999
+pharmaceuticals,123,CHART,15,0.6969292500000001
+pharmaceuticals,13,CHART,15,0.6881684999999998
+pharmaceuticals,99,CHART,15,0.68679475
+pharmaceuticals,100,CHART,15,0.68949125
+pharmaceuticals,314,CHART,15,0.68949125
+pharmaceuticals,75,CHART,15,0.6969292500000001
+pharmaceuticals,76,CHART,15,0.6881684999999998
+pharmaceuticals,80,CHART,15,0.6969292500000001
+pharmaceuticals,67,CHART,20,0.6891214999999999
+pharmaceuticals,68,CHART,20,0.6842085
+pharmaceuticals,69,CHART,20,0.68949125
+pharmaceuticals,70,CHART,20,0.6891214999999999
+pharmaceuticals,71,CHART,20,0.6969292500000001
+pharmaceuticals,72,CHART,20,0.6969292500000001
+pharmaceuticals,0,CHART,20,0.6969292500000001
+pharmaceuticals,1,CHART,20,0.6881684999999998
+pharmaceuticals,2,CHART,20,0.6847167500000001
+pharmaceuticals,42,CHART,20,0.6969292500000001
+pharmaceuticals,777,CHART,20,0.68949125
+pharmaceuticals,2024,CHART,20,0.6891214999999999
+pharmaceuticals,123,CHART,20,0.6969292500000001
+pharmaceuticals,13,CHART,20,0.6969292500000001
+pharmaceuticals,99,CHART,20,0.68679475
+pharmaceuticals,100,CHART,20,0.68949125
+pharmaceuticals,314,CHART,20,0.68949125
+pharmaceuticals,75,CHART,20,0.6969292500000001
+pharmaceuticals,76,CHART,20,0.6969292500000001
+pharmaceuticals,80,CHART,20,0.6969292500000001
+pharmaceuticals,67,CHART,25,0.68949125
+pharmaceuticals,68,CHART,25,0.6969292500000001
+pharmaceuticals,69,CHART,25,0.68949125
+pharmaceuticals,70,CHART,25,0.6891214999999999
+pharmaceuticals,71,CHART,25,0.6969292500000001
+pharmaceuticals,72,CHART,25,0.6969292500000001
+pharmaceuticals,0,CHART,25,0.6969292500000001
+pharmaceuticals,1,CHART,25,0.6881684999999998
+pharmaceuticals,2,CHART,25,0.6969292500000001
+pharmaceuticals,42,CHART,25,0.6969292500000001
+pharmaceuticals,777,CHART,25,0.6969292500000001
+pharmaceuticals,2024,CHART,25,0.6891214999999999
+pharmaceuticals,123,CHART,25,0.6969292500000001
+pharmaceuticals,13,CHART,25,0.6969292500000001
+pharmaceuticals,99,CHART,25,0.68949125
+pharmaceuticals,100,CHART,25,0.6969292500000001
+pharmaceuticals,314,CHART,25,0.6969292500000001
+pharmaceuticals,75,CHART,25,0.6969292500000001
+pharmaceuticals,76,CHART,25,0.6969292500000001
+pharmaceuticals,80,CHART,25,0.6969292500000001
+pharmaceuticals,67,CHART,30,0.6969292500000001
+pharmaceuticals,68,CHART,30,0.6969292500000001
+pharmaceuticals,69,CHART,30,0.6969292500000001
+pharmaceuticals,70,CHART,30,0.6969292500000001
+pharmaceuticals,71,CHART,30,0.6969292500000001
+pharmaceuticals,72,CHART,30,0.6969292500000001
+pharmaceuticals,0,CHART,30,0.6969292500000001
+pharmaceuticals,1,CHART,30,0.6969292500000001
+pharmaceuticals,2,CHART,30,0.6969292500000001
+pharmaceuticals,42,CHART,30,0.6969292500000001
+pharmaceuticals,777,CHART,30,0.6969292500000001
+pharmaceuticals,2024,CHART,30,0.6969292500000001
+pharmaceuticals,123,CHART,30,0.6969292500000001
+pharmaceuticals,13,CHART,30,0.6969292500000001
+pharmaceuticals,99,CHART,30,0.6969292500000001
+pharmaceuticals,100,CHART,30,0.6969292500000001
+pharmaceuticals,314,CHART,30,0.6969292500000001
+pharmaceuticals,75,CHART,30,0.6969292500000001
+pharmaceuticals,76,CHART,30,0.6969292500000001
+pharmaceuticals,80,CHART,30,0.6969292500000001
+pharmaceuticals,67,Coordinate descent,10,0.6881684999999998
+pharmaceuticals,68,Coordinate descent,10,0.6969292500000001
+pharmaceuticals,69,Coordinate descent,10,0.6775352499999999
+pharmaceuticals,70,Coordinate descent,10,0.6847167500000001
+pharmaceuticals,71,Coordinate descent,10,0.6969292500000001
+pharmaceuticals,72,Coordinate descent,10,0.6969292500000001
+pharmaceuticals,0,Coordinate descent,10,0.6703702499999998
+pharmaceuticals,1,Coordinate descent,10,0.67535875
+pharmaceuticals,2,Coordinate descent,10,0.681749
+pharmaceuticals,42,Coordinate descent,10,0.6969292500000001
+pharmaceuticals,777,Coordinate descent,10,0.6881684999999998
+pharmaceuticals,2024,Coordinate descent,10,0.6969292500000001
+pharmaceuticals,123,Coordinate descent,10,0.6891214999999999
+pharmaceuticals,13,Coordinate descent,10,0.677076
+pharmaceuticals,99,Coordinate descent,10,0.6969292500000001
+pharmaceuticals,100,Coordinate descent,10,0.6969292500000001
+pharmaceuticals,314,Coordinate descent,10,0.6891214999999999
+pharmaceuticals,75,Coordinate descent,10,0.6775352499999999
+pharmaceuticals,76,Coordinate descent,10,0.6775352499999999
+pharmaceuticals,80,Coordinate descent,10,0.6685844999999999
+pharmaceuticals,67,Coordinate descent,15,0.6969292500000001
+pharmaceuticals,68,Coordinate descent,15,0.6969292500000001
+pharmaceuticals,69,Coordinate descent,15,0.6837250000000001
+pharmaceuticals,70,Coordinate descent,15,0.6888844999999999
+pharmaceuticals,71,Coordinate descent,15,0.6969292500000001
+pharmaceuticals,72,Coordinate descent,15,0.6969292500000001
+pharmaceuticals,0,Coordinate descent,15,0.67701575
+pharmaceuticals,1,Coordinate descent,15,0.6811979999999999
+pharmaceuticals,2,Coordinate descent,15,0.681749
+pharmaceuticals,42,Coordinate descent,15,0.6969292500000001
+pharmaceuticals,777,Coordinate descent,15,0.6969292500000001
+pharmaceuticals,2024,Coordinate descent,15,0.6969292500000001
+pharmaceuticals,123,Coordinate descent,15,0.6969292500000001
+pharmaceuticals,13,Coordinate descent,15,0.683205
+pharmaceuticals,99,Coordinate descent,15,0.6969292500000001
+pharmaceuticals,100,Coordinate descent,15,0.6969292500000001
+pharmaceuticals,314,Coordinate descent,15,0.6969292500000001
+pharmaceuticals,75,Coordinate descent,15,0.6811979999999999
+pharmaceuticals,76,Coordinate descent,15,0.6811979999999999
+pharmaceuticals,80,Coordinate descent,15,0.681749
+pharmaceuticals,67,Coordinate descent,20,0.6969292500000001
+pharmaceuticals,68,Coordinate descent,20,0.6969292500000001
+pharmaceuticals,69,Coordinate descent,20,0.6837250000000001
+pharmaceuticals,70,Coordinate descent,20,0.6888844999999999
+pharmaceuticals,71,Coordinate descent,20,0.6969292500000001
+pharmaceuticals,72,Coordinate descent,20,0.6969292500000001
+pharmaceuticals,0,Coordinate descent,20,0.6881684999999998
+pharmaceuticals,1,Coordinate descent,20,0.6837250000000001
+pharmaceuticals,2,Coordinate descent,20,0.6891214999999999
+pharmaceuticals,42,Coordinate descent,20,0.6969292500000001
+pharmaceuticals,777,Coordinate descent,20,0.6969292500000001
+pharmaceuticals,2024,Coordinate descent,20,0.6969292500000001
+pharmaceuticals,123,Coordinate descent,20,0.6969292500000001
+pharmaceuticals,13,Coordinate descent,20,0.6888844999999999
+pharmaceuticals,99,Coordinate descent,20,0.6969292500000001
+pharmaceuticals,100,Coordinate descent,20,0.6969292500000001
+pharmaceuticals,314,Coordinate descent,20,0.6969292500000001
+pharmaceuticals,75,Coordinate descent,20,0.6837250000000001
+pharmaceuticals,76,Coordinate descent,20,0.6837250000000001
+pharmaceuticals,80,Coordinate descent,20,0.6891214999999999
+pharmaceuticals,67,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,68,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,69,Coordinate descent,25,0.6837250000000001
+pharmaceuticals,70,Coordinate descent,25,0.6888844999999999
+pharmaceuticals,71,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,72,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,0,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,1,Coordinate descent,25,0.6837250000000001
+pharmaceuticals,2,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,42,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,777,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,2024,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,123,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,13,Coordinate descent,25,0.6888844999999999
+pharmaceuticals,99,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,100,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,314,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,75,Coordinate descent,25,0.6837250000000001
+pharmaceuticals,76,Coordinate descent,25,0.6837250000000001
+pharmaceuticals,80,Coordinate descent,25,0.6969292500000001
+pharmaceuticals,67,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,68,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,69,Coordinate descent,30,0.6891214999999999
+pharmaceuticals,70,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,71,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,72,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,0,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,1,Coordinate descent,30,0.6891214999999999
+pharmaceuticals,2,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,42,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,777,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,2024,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,123,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,13,Coordinate descent,30,0.6888844999999999
+pharmaceuticals,99,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,100,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,314,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,75,Coordinate descent,30,0.6891214999999999
+pharmaceuticals,76,Coordinate descent,30,0.6891214999999999
+pharmaceuticals,80,Coordinate descent,30,0.6969292500000001
+pharmaceuticals,67,TPE,10,0.6775352499999999
+pharmaceuticals,68,TPE,10,0.6794897499999999
+pharmaceuticals,69,TPE,10,0.6775352499999999
+pharmaceuticals,70,TPE,10,0.6842085
+pharmaceuticals,71,TPE,10,0.68679475
+pharmaceuticals,72,TPE,10,0.6794897499999999
+pharmaceuticals,0,TPE,10,0.676284
+pharmaceuticals,1,TPE,10,0.67535875
+pharmaceuticals,2,TPE,10,0.667777
+pharmaceuticals,42,TPE,10,0.68679475
+pharmaceuticals,777,TPE,10,0.6778069999999999
+pharmaceuticals,2024,TPE,10,0.68679475
+pharmaceuticals,123,TPE,10,0.6829832499999999
+pharmaceuticals,13,TPE,10,0.6771260000000001
+pharmaceuticals,99,TPE,10,0.6794897499999999
+pharmaceuticals,100,TPE,10,0.68679475
+pharmaceuticals,314,TPE,10,0.683449
+pharmaceuticals,75,TPE,10,0.6753245
+pharmaceuticals,76,TPE,10,0.67736075
+pharmaceuticals,80,TPE,10,0.6664825000000001
+pharmaceuticals,67,TPE,15,0.681749
+pharmaceuticals,68,TPE,15,0.68949125
+pharmaceuticals,69,TPE,15,0.6891214999999999
+pharmaceuticals,70,TPE,15,0.6888844999999999
+pharmaceuticals,71,TPE,15,0.6969292500000001
+pharmaceuticals,72,TPE,15,0.68949125
+pharmaceuticals,0,TPE,15,0.683449
+pharmaceuticals,1,TPE,15,0.67535875
+pharmaceuticals,2,TPE,15,0.6891214999999999
+pharmaceuticals,42,TPE,15,0.68679475
+pharmaceuticals,777,TPE,15,0.6778069999999999
+pharmaceuticals,2024,TPE,15,0.6881684999999998
+pharmaceuticals,123,TPE,15,0.6842085
+pharmaceuticals,13,TPE,15,0.6969292500000001
+pharmaceuticals,99,TPE,15,0.6794897499999999
+pharmaceuticals,100,TPE,15,0.68679475
+pharmaceuticals,314,TPE,15,0.68679475
+pharmaceuticals,75,TPE,15,0.6969292500000001
+pharmaceuticals,76,TPE,15,0.683449
+pharmaceuticals,80,TPE,15,0.6853585
+pharmaceuticals,67,TPE,20,0.6881684999999998
+pharmaceuticals,68,TPE,20,0.6969292500000001
+pharmaceuticals,69,TPE,20,0.6891214999999999
+pharmaceuticals,70,TPE,20,0.6888844999999999
+pharmaceuticals,71,TPE,20,0.6969292500000001
+pharmaceuticals,72,TPE,20,0.68949125
+pharmaceuticals,0,TPE,20,0.68949125
+pharmaceuticals,1,TPE,20,0.68121125
+pharmaceuticals,2,TPE,20,0.6891214999999999
+pharmaceuticals,42,TPE,20,0.6891214999999999
+pharmaceuticals,777,TPE,20,0.6778069999999999
+pharmaceuticals,2024,TPE,20,0.6969292500000001
+pharmaceuticals,123,TPE,20,0.68679475
+pharmaceuticals,13,TPE,20,0.6969292500000001
+pharmaceuticals,99,TPE,20,0.68679475
+pharmaceuticals,100,TPE,20,0.68949125
+pharmaceuticals,314,TPE,20,0.6891214999999999
+pharmaceuticals,75,TPE,20,0.6969292500000001
+pharmaceuticals,76,TPE,20,0.6842085
+pharmaceuticals,80,TPE,20,0.6853585
+pharmaceuticals,67,TPE,25,0.6881684999999998
+pharmaceuticals,68,TPE,25,0.6969292500000001
+pharmaceuticals,69,TPE,25,0.6891214999999999
+pharmaceuticals,70,TPE,25,0.6888844999999999
+pharmaceuticals,71,TPE,25,0.6969292500000001
+pharmaceuticals,72,TPE,25,0.68949125
+pharmaceuticals,0,TPE,25,0.6969292500000001
+pharmaceuticals,1,TPE,25,0.68121125
+pharmaceuticals,2,TPE,25,0.6891214999999999
+pharmaceuticals,42,TPE,25,0.6891214999999999
+pharmaceuticals,777,TPE,25,0.68679475
+pharmaceuticals,2024,TPE,25,0.6969292500000001
+pharmaceuticals,123,TPE,25,0.68949125
+pharmaceuticals,13,TPE,25,0.6969292500000001
+pharmaceuticals,99,TPE,25,0.6969292500000001
+pharmaceuticals,100,TPE,25,0.68949125
+pharmaceuticals,314,TPE,25,0.6969292500000001
+pharmaceuticals,75,TPE,25,0.6969292500000001
+pharmaceuticals,76,TPE,25,0.6888844999999999
+pharmaceuticals,80,TPE,25,0.6853585
+pharmaceuticals,67,TPE,30,0.6881684999999998
+pharmaceuticals,68,TPE,30,0.6969292500000001
+pharmaceuticals,69,TPE,30,0.6891214999999999
+pharmaceuticals,70,TPE,30,0.6969292500000001
+pharmaceuticals,71,TPE,30,0.6969292500000001
+pharmaceuticals,72,TPE,30,0.68949125
+pharmaceuticals,0,TPE,30,0.6969292500000001
+pharmaceuticals,1,TPE,30,0.68121125
+pharmaceuticals,2,TPE,30,0.6891214999999999
+pharmaceuticals,42,TPE,30,0.6891214999999999
+pharmaceuticals,777,TPE,30,0.68679475
+pharmaceuticals,2024,TPE,30,0.6969292500000001
+pharmaceuticals,123,TPE,30,0.68949125
+pharmaceuticals,13,TPE,30,0.6969292500000001
+pharmaceuticals,99,TPE,30,0.6969292500000001
+pharmaceuticals,100,TPE,30,0.68949125
+pharmaceuticals,314,TPE,30,0.6969292500000001
+pharmaceuticals,75,TPE,30,0.6969292500000001
+pharmaceuticals,76,TPE,30,0.6888844999999999
+pharmaceuticals,80,TPE,30,0.6853585
+pharmaceuticals,67,LLM controller,10,0.6881684999999998
+pharmaceuticals,68,LLM controller,10,0.68679475
+pharmaceuticals,69,LLM controller,10,0.6811979999999999
+pharmaceuticals,70,LLM controller,10,0.6888844999999999
+pharmaceuticals,71,LLM controller,10,0.68679475
+pharmaceuticals,72,LLM controller,10,0.6969292500000001
+pharmaceuticals,0,LLM controller,10,0.67701575
+pharmaceuticals,1,LLM controller,10,0.6847167500000001
+pharmaceuticals,2,LLM controller,10,0.667777
+pharmaceuticals,42,LLM controller,10,0.68679475
+pharmaceuticals,777,LLM controller,10,0.6778069999999999
+pharmaceuticals,2024,LLM controller,10,0.68679475
+pharmaceuticals,123,LLM controller,10,0.6829832499999999
+pharmaceuticals,13,LLM controller,10,0.6771260000000001
+pharmaceuticals,99,LLM controller,10,0.6794897499999999
+pharmaceuticals,100,LLM controller,10,0.68679475
+pharmaceuticals,314,LLM controller,10,0.683449
+pharmaceuticals,75,LLM controller,10,0.6753245
+pharmaceuticals,76,LLM controller,10,0.67736075
+pharmaceuticals,80,LLM controller,10,0.6664825000000001
+pharmaceuticals,67,LLM controller,15,0.6969292500000001
+pharmaceuticals,68,LLM controller,15,0.6969292500000001
+pharmaceuticals,69,LLM controller,15,0.6837250000000001
+pharmaceuticals,70,LLM controller,15,0.6888844999999999
+pharmaceuticals,71,LLM controller,15,0.68679475
+pharmaceuticals,72,LLM controller,15,0.6969292500000001
+pharmaceuticals,0,LLM controller,15,0.6853585
+pharmaceuticals,1,LLM controller,15,0.6847167500000001
+pharmaceuticals,2,LLM controller,15,0.667777
+pharmaceuticals,42,LLM controller,15,0.68679475
+pharmaceuticals,777,LLM controller,15,0.6881684999999998
+pharmaceuticals,2024,LLM controller,15,0.68679475
+pharmaceuticals,123,LLM controller,15,0.6829832499999999
+pharmaceuticals,13,LLM controller,15,0.6806397500000001
+pharmaceuticals,99,LLM controller,15,0.6794897499999999
+pharmaceuticals,100,LLM controller,15,0.68679475
+pharmaceuticals,314,LLM controller,15,0.683449
+pharmaceuticals,75,LLM controller,15,0.683449
+pharmaceuticals,76,LLM controller,15,0.67736075
+pharmaceuticals,80,LLM controller,15,0.6888844999999999
+pharmaceuticals,67,LLM controller,20,0.6969292500000001
+pharmaceuticals,68,LLM controller,20,0.6969292500000001
+pharmaceuticals,69,LLM controller,20,0.6837250000000001
+pharmaceuticals,70,LLM controller,20,0.6888844999999999
+pharmaceuticals,71,LLM controller,20,0.68679475
+pharmaceuticals,72,LLM controller,20,0.6969292500000001
+pharmaceuticals,0,LLM controller,20,0.6969292500000001
+pharmaceuticals,1,LLM controller,20,0.6847167500000001
+pharmaceuticals,2,LLM controller,20,0.6826575000000001
+pharmaceuticals,42,LLM controller,20,0.68679475
+pharmaceuticals,777,LLM controller,20,0.6881684999999998
+pharmaceuticals,2024,LLM controller,20,0.68679475
+pharmaceuticals,123,LLM controller,20,0.6847167500000001
+pharmaceuticals,13,LLM controller,20,0.6806397500000001
+pharmaceuticals,99,LLM controller,20,0.6794897499999999
+pharmaceuticals,100,LLM controller,20,0.68679475
+pharmaceuticals,314,LLM controller,20,0.6853585
+pharmaceuticals,75,LLM controller,20,0.683449
+pharmaceuticals,76,LLM controller,20,0.6826575000000001
+pharmaceuticals,80,LLM controller,20,0.6888844999999999
+pharmaceuticals,67,LLM controller,25,0.6969292500000001
+pharmaceuticals,68,LLM controller,25,0.6969292500000001
+pharmaceuticals,69,LLM controller,25,0.6837250000000001
+pharmaceuticals,70,LLM controller,25,0.6888844999999999
+pharmaceuticals,71,LLM controller,25,0.6969292500000001
+pharmaceuticals,72,LLM controller,25,0.6969292500000001
+pharmaceuticals,0,LLM controller,25,0.6969292500000001
+pharmaceuticals,1,LLM controller,25,0.6847167500000001
+pharmaceuticals,2,LLM controller,25,0.6826575000000001
+pharmaceuticals,42,LLM controller,25,0.6888844999999999
+pharmaceuticals,777,LLM controller,25,0.6881684999999998
+pharmaceuticals,2024,LLM controller,25,0.68679475
+pharmaceuticals,123,LLM controller,25,0.6847167500000001
+pharmaceuticals,13,LLM controller,25,0.6806397500000001
+pharmaceuticals,99,LLM controller,25,0.6794897499999999
+pharmaceuticals,100,LLM controller,25,0.68679475
+pharmaceuticals,314,LLM controller,25,0.6853585
+pharmaceuticals,75,LLM controller,25,0.683449
+pharmaceuticals,76,LLM controller,25,0.6826575000000001
+pharmaceuticals,80,LLM controller,25,0.6888844999999999
+pharmaceuticals,67,LLM controller,30,0.6969292500000001
+pharmaceuticals,68,LLM controller,30,0.6969292500000001
+pharmaceuticals,69,LLM controller,30,0.6837250000000001
+pharmaceuticals,70,LLM controller,30,0.6888844999999999
+pharmaceuticals,71,LLM controller,30,0.6969292500000001
+pharmaceuticals,72,LLM controller,30,0.6969292500000001
+pharmaceuticals,0,LLM controller,30,0.6969292500000001
+pharmaceuticals,1,LLM controller,30,0.6969292500000001
+pharmaceuticals,2,LLM controller,30,0.6826575000000001
+pharmaceuticals,42,LLM controller,30,0.6888844999999999
+pharmaceuticals,777,LLM controller,30,0.6881684999999998
+pharmaceuticals,2024,LLM controller,30,0.68679475
+pharmaceuticals,123,LLM controller,30,0.6847167500000001
+pharmaceuticals,13,LLM controller,30,0.6806397500000001
+pharmaceuticals,99,LLM controller,30,0.6794897499999999
+pharmaceuticals,100,LLM controller,30,0.68679475
+pharmaceuticals,314,LLM controller,30,0.6853585
+pharmaceuticals,75,LLM controller,30,0.683449
+pharmaceuticals,76,LLM controller,30,0.6826575000000001
+pharmaceuticals,80,LLM controller,30,0.6891214999999999
+pharmaceuticals,67,Random,10,0.6775352499999999
+pharmaceuticals,68,Random,10,0.6794897499999999
+pharmaceuticals,69,Random,10,0.6775352499999999
+pharmaceuticals,70,Random,10,0.6842085
+pharmaceuticals,71,Random,10,0.68679475
+pharmaceuticals,72,Random,10,0.6794897499999999
+pharmaceuticals,0,Random,10,0.676284
+pharmaceuticals,1,Random,10,0.67535875
+pharmaceuticals,2,Random,10,0.667777
+pharmaceuticals,42,Random,10,0.68679475
+pharmaceuticals,777,Random,10,0.6778069999999999
+pharmaceuticals,2024,Random,10,0.68679475
+pharmaceuticals,123,Random,10,0.6829832499999999
+pharmaceuticals,13,Random,10,0.6771260000000001
+pharmaceuticals,99,Random,10,0.6794897499999999
+pharmaceuticals,100,Random,10,0.68679475
+pharmaceuticals,314,Random,10,0.683449
+pharmaceuticals,75,Random,10,0.6753245
+pharmaceuticals,76,Random,10,0.67736075
+pharmaceuticals,80,Random,10,0.6664825000000001
+pharmaceuticals,67,Random,15,0.6775352499999999
+pharmaceuticals,68,Random,15,0.6794897499999999
+pharmaceuticals,69,Random,15,0.6775352499999999
+pharmaceuticals,70,Random,15,0.6842085
+pharmaceuticals,71,Random,15,0.68679475
+pharmaceuticals,72,Random,15,0.6794897499999999
+pharmaceuticals,0,Random,15,0.676284
+pharmaceuticals,1,Random,15,0.67535875
+pharmaceuticals,2,Random,15,0.667777
+pharmaceuticals,42,Random,15,0.68679475
+pharmaceuticals,777,Random,15,0.6881684999999998
+pharmaceuticals,2024,Random,15,0.68679475
+pharmaceuticals,123,Random,15,0.6829832499999999
+pharmaceuticals,13,Random,15,0.6806397500000001
+pharmaceuticals,99,Random,15,0.6794897499999999
+pharmaceuticals,100,Random,15,0.68679475
+pharmaceuticals,314,Random,15,0.683449
+pharmaceuticals,75,Random,15,0.683449
+pharmaceuticals,76,Random,15,0.67736075
+pharmaceuticals,80,Random,15,0.6888844999999999
+pharmaceuticals,67,Random,20,0.6775352499999999
+pharmaceuticals,68,Random,20,0.6837250000000001
+pharmaceuticals,69,Random,20,0.6775352499999999
+pharmaceuticals,70,Random,20,0.6842085
+pharmaceuticals,71,Random,20,0.68679475
+pharmaceuticals,72,Random,20,0.68949125
+pharmaceuticals,0,Random,20,0.6811979999999999
+pharmaceuticals,1,Random,20,0.67535875
+pharmaceuticals,2,Random,20,0.6826575000000001
+pharmaceuticals,42,Random,20,0.68679475
+pharmaceuticals,777,Random,20,0.6881684999999998
+pharmaceuticals,2024,Random,20,0.68679475
+pharmaceuticals,123,Random,20,0.6847167500000001
+pharmaceuticals,13,Random,20,0.6806397500000001
+pharmaceuticals,99,Random,20,0.6794897499999999
+pharmaceuticals,100,Random,20,0.68679475
+pharmaceuticals,314,Random,20,0.6853585
+pharmaceuticals,75,Random,20,0.683449
+pharmaceuticals,76,Random,20,0.6826575000000001
+pharmaceuticals,80,Random,20,0.6888844999999999
+pharmaceuticals,67,Random,25,0.6775352499999999
+pharmaceuticals,68,Random,25,0.6837250000000001
+pharmaceuticals,69,Random,25,0.6806397500000001
+pharmaceuticals,70,Random,25,0.6842085
+pharmaceuticals,71,Random,25,0.6969292500000001
+pharmaceuticals,72,Random,25,0.68949125
+pharmaceuticals,0,Random,25,0.6811979999999999
+pharmaceuticals,1,Random,25,0.67535875
+pharmaceuticals,2,Random,25,0.6826575000000001
+pharmaceuticals,42,Random,25,0.6888844999999999
+pharmaceuticals,777,Random,25,0.6881684999999998
+pharmaceuticals,2024,Random,25,0.68679475
+pharmaceuticals,123,Random,25,0.6847167500000001
+pharmaceuticals,13,Random,25,0.6806397500000001
+pharmaceuticals,99,Random,25,0.6794897499999999
+pharmaceuticals,100,Random,25,0.68679475
+pharmaceuticals,314,Random,25,0.6853585
+pharmaceuticals,75,Random,25,0.683449
+pharmaceuticals,76,Random,25,0.6826575000000001
+pharmaceuticals,80,Random,25,0.6888844999999999
+pharmaceuticals,67,Random,30,0.6775352499999999
+pharmaceuticals,68,Random,30,0.6837250000000001
+pharmaceuticals,69,Random,30,0.6806397500000001
+pharmaceuticals,70,Random,30,0.6842085
+pharmaceuticals,71,Random,30,0.6969292500000001
+pharmaceuticals,72,Random,30,0.68949125
+pharmaceuticals,0,Random,30,0.6881684999999998
+pharmaceuticals,1,Random,30,0.6771260000000001
+pharmaceuticals,2,Random,30,0.6826575000000001
+pharmaceuticals,42,Random,30,0.6888844999999999
+pharmaceuticals,777,Random,30,0.6881684999999998
+pharmaceuticals,2024,Random,30,0.68679475
+pharmaceuticals,123,Random,30,0.6847167500000001
+pharmaceuticals,13,Random,30,0.6806397500000001
+pharmaceuticals,99,Random,30,0.6794897499999999
+pharmaceuticals,100,Random,30,0.68679475
+pharmaceuticals,314,Random,30,0.6853585
+pharmaceuticals,75,Random,30,0.683449
+pharmaceuticals,76,Random,30,0.6826575000000001
+pharmaceuticals,80,Random,30,0.6891214999999999
+finance_en,67,CHART,10,0.7272177499999999
+finance_en,68,CHART,10,0.7358720000000001
+finance_en,69,CHART,10,0.7097140000000001
+finance_en,70,CHART,10,0.7358720000000001
+finance_en,71,CHART,10,0.73043525
+finance_en,72,CHART,10,0.7358720000000001
+finance_en,0,CHART,10,0.71815875
+finance_en,1,CHART,10,0.7358720000000001
+finance_en,2,CHART,10,0.72874
+finance_en,42,CHART,10,0.71815875
+finance_en,777,CHART,10,0.73043525
+finance_en,2024,CHART,10,0.73043525
+finance_en,123,CHART,10,0.68955275
+finance_en,13,CHART,10,0.7115825
+finance_en,99,CHART,10,0.7358720000000001
+finance_en,100,CHART,10,0.7358720000000001
+finance_en,314,CHART,10,0.7358720000000001
+finance_en,75,CHART,10,0.7206410000000001
+finance_en,76,CHART,10,0.7097140000000001
+finance_en,80,CHART,10,0.71177875
+finance_en,67,CHART,15,0.73043525
+finance_en,68,CHART,15,0.7358720000000001
+finance_en,69,CHART,15,0.71815875
+finance_en,70,CHART,15,0.7358720000000001
+finance_en,71,CHART,15,0.73043525
+finance_en,72,CHART,15,0.7358720000000001
+finance_en,0,CHART,15,0.7358720000000001
+finance_en,1,CHART,15,0.7358720000000001
+finance_en,2,CHART,15,0.72874
+finance_en,42,CHART,15,0.7358720000000001
+finance_en,777,CHART,15,0.73043525
+finance_en,2024,CHART,15,0.7358720000000001
+finance_en,123,CHART,15,0.7358720000000001
+finance_en,13,CHART,15,0.725257
+finance_en,99,CHART,15,0.7358720000000001
+finance_en,100,CHART,15,0.7358720000000001
+finance_en,314,CHART,15,0.7358720000000001
+finance_en,75,CHART,15,0.7358720000000001
+finance_en,76,CHART,15,0.7272177499999999
+finance_en,80,CHART,15,0.7272177499999999
+finance_en,67,CHART,20,0.73043525
+finance_en,68,CHART,20,0.7358720000000001
+finance_en,69,CHART,20,0.7358720000000001
+finance_en,70,CHART,20,0.7358720000000001
+finance_en,71,CHART,20,0.7358720000000001
+finance_en,72,CHART,20,0.7358720000000001
+finance_en,0,CHART,20,0.7358720000000001
+finance_en,1,CHART,20,0.7358720000000001
+finance_en,2,CHART,20,0.73043525
+finance_en,42,CHART,20,0.7358720000000001
+finance_en,777,CHART,20,0.7358720000000001
+finance_en,2024,CHART,20,0.7358720000000001
+finance_en,123,CHART,20,0.7358720000000001
+finance_en,13,CHART,20,0.73043525
+finance_en,99,CHART,20,0.7358720000000001
+finance_en,100,CHART,20,0.7358720000000001
+finance_en,314,CHART,20,0.7358720000000001
+finance_en,75,CHART,20,0.7358720000000001
+finance_en,76,CHART,20,0.7358720000000001
+finance_en,80,CHART,20,0.7272177499999999
+finance_en,67,CHART,25,0.7358720000000001
+finance_en,68,CHART,25,0.7358720000000001
+finance_en,69,CHART,25,0.7358720000000001
+finance_en,70,CHART,25,0.7358720000000001
+finance_en,71,CHART,25,0.7358720000000001
+finance_en,72,CHART,25,0.7358720000000001
+finance_en,0,CHART,25,0.7358720000000001
+finance_en,1,CHART,25,0.7358720000000001
+finance_en,2,CHART,25,0.73043525
+finance_en,42,CHART,25,0.7358720000000001
+finance_en,777,CHART,25,0.7358720000000001
+finance_en,2024,CHART,25,0.7358720000000001
+finance_en,123,CHART,25,0.7358720000000001
+finance_en,13,CHART,25,0.7358720000000001
+finance_en,99,CHART,25,0.7358720000000001
+finance_en,100,CHART,25,0.7358720000000001
+finance_en,314,CHART,25,0.7358720000000001
+finance_en,75,CHART,25,0.7358720000000001
+finance_en,76,CHART,25,0.7358720000000001
+finance_en,80,CHART,25,0.73043525
+finance_en,67,CHART,30,0.7358720000000001
+finance_en,68,CHART,30,0.7358720000000001
+finance_en,69,CHART,30,0.7358720000000001
+finance_en,70,CHART,30,0.7358720000000001
+finance_en,71,CHART,30,0.7358720000000001
+finance_en,72,CHART,30,0.7358720000000001
+finance_en,0,CHART,30,0.7358720000000001
+finance_en,1,CHART,30,0.7358720000000001
+finance_en,2,CHART,30,0.7358720000000001
+finance_en,42,CHART,30,0.7358720000000001
+finance_en,777,CHART,30,0.7358720000000001
+finance_en,2024,CHART,30,0.7358720000000001
+finance_en,123,CHART,30,0.7358720000000001
+finance_en,13,CHART,30,0.7358720000000001
+finance_en,99,CHART,30,0.7358720000000001
+finance_en,100,CHART,30,0.7358720000000001
+finance_en,314,CHART,30,0.7358720000000001
+finance_en,75,CHART,30,0.7358720000000001
+finance_en,76,CHART,30,0.7358720000000001
+finance_en,80,CHART,30,0.7358720000000001
+finance_en,67,Coordinate descent,10,0.7244897499999999
+finance_en,68,Coordinate descent,10,0.7358720000000001
+finance_en,69,Coordinate descent,10,0.6224459999999999
+finance_en,70,Coordinate descent,10,0.73043525
+finance_en,71,Coordinate descent,10,0.7272177499999999
+finance_en,72,Coordinate descent,10,0.7358720000000001
+finance_en,0,Coordinate descent,10,0.6574562499999999
+finance_en,1,Coordinate descent,10,0.7244897499999999
+finance_en,2,Coordinate descent,10,0.7244897499999999
+finance_en,42,Coordinate descent,10,0.7272177499999999
+finance_en,777,Coordinate descent,10,0.7244897499999999
+finance_en,2024,Coordinate descent,10,0.73043525
+finance_en,123,Coordinate descent,10,0.68955275
+finance_en,13,Coordinate descent,10,0.7244897499999999
+finance_en,99,Coordinate descent,10,0.7358720000000001
+finance_en,100,Coordinate descent,10,0.7272177499999999
+finance_en,314,Coordinate descent,10,0.73043525
+finance_en,75,Coordinate descent,10,0.72874
+finance_en,76,Coordinate descent,10,0.65967075
+finance_en,80,Coordinate descent,10,0.65967075
+finance_en,67,Coordinate descent,15,0.725257
+finance_en,68,Coordinate descent,15,0.7358720000000001
+finance_en,69,Coordinate descent,15,0.6224459999999999
+finance_en,70,Coordinate descent,15,0.73043525
+finance_en,71,Coordinate descent,15,0.7358720000000001
+finance_en,72,Coordinate descent,15,0.7358720000000001
+finance_en,0,Coordinate descent,15,0.725257
+finance_en,1,Coordinate descent,15,0.7244897499999999
+finance_en,2,Coordinate descent,15,0.7244897499999999
+finance_en,42,Coordinate descent,15,0.7358720000000001
+finance_en,777,Coordinate descent,15,0.7244897499999999
+finance_en,2024,Coordinate descent,15,0.73043525
+finance_en,123,Coordinate descent,15,0.7272177499999999
+finance_en,13,Coordinate descent,15,0.7244897499999999
+finance_en,99,Coordinate descent,15,0.7358720000000001
+finance_en,100,Coordinate descent,15,0.7358720000000001
+finance_en,314,Coordinate descent,15,0.73043525
+finance_en,75,Coordinate descent,15,0.7358720000000001
+finance_en,76,Coordinate descent,15,0.6751385000000001
+finance_en,80,Coordinate descent,15,0.6751385000000001
+finance_en,67,Coordinate descent,20,0.7358720000000001
+finance_en,68,Coordinate descent,20,0.7358720000000001
+finance_en,69,Coordinate descent,20,0.64200625
+finance_en,70,Coordinate descent,20,0.7358720000000001
+finance_en,71,Coordinate descent,20,0.7358720000000001
+finance_en,72,Coordinate descent,20,0.7358720000000001
+finance_en,0,Coordinate descent,20,0.7358720000000001
+finance_en,1,Coordinate descent,20,0.72874
+finance_en,2,Coordinate descent,20,0.72874
+finance_en,42,Coordinate descent,20,0.7358720000000001
+finance_en,777,Coordinate descent,20,0.72874
+finance_en,2024,Coordinate descent,20,0.7358720000000001
+finance_en,123,Coordinate descent,20,0.7358720000000001
+finance_en,13,Coordinate descent,20,0.72874
+finance_en,99,Coordinate descent,20,0.7358720000000001
+finance_en,100,Coordinate descent,20,0.7358720000000001
+finance_en,314,Coordinate descent,20,0.7358720000000001
+finance_en,75,Coordinate descent,20,0.7358720000000001
+finance_en,76,Coordinate descent,20,0.6919145
+finance_en,80,Coordinate descent,20,0.6919145
+finance_en,67,Coordinate descent,25,0.7358720000000001
+finance_en,68,Coordinate descent,25,0.7358720000000001
+finance_en,69,Coordinate descent,25,0.685129
+finance_en,70,Coordinate descent,25,0.7358720000000001
+finance_en,71,Coordinate descent,25,0.7358720000000001
+finance_en,72,Coordinate descent,25,0.7358720000000001
+finance_en,0,Coordinate descent,25,0.7358720000000001
+finance_en,1,Coordinate descent,25,0.7358720000000001
+finance_en,2,Coordinate descent,25,0.7358720000000001
+finance_en,42,Coordinate descent,25,0.7358720000000001
+finance_en,777,Coordinate descent,25,0.7358720000000001
+finance_en,2024,Coordinate descent,25,0.7358720000000001
+finance_en,123,Coordinate descent,25,0.7358720000000001
+finance_en,13,Coordinate descent,25,0.7358720000000001
+finance_en,99,Coordinate descent,25,0.7358720000000001
+finance_en,100,Coordinate descent,25,0.7358720000000001
+finance_en,314,Coordinate descent,25,0.7358720000000001
+finance_en,75,Coordinate descent,25,0.7358720000000001
+finance_en,76,Coordinate descent,25,0.7272177499999999
+finance_en,80,Coordinate descent,25,0.7272177499999999
+finance_en,67,Coordinate descent,30,0.7358720000000001
+finance_en,68,Coordinate descent,30,0.7358720000000001
+finance_en,69,Coordinate descent,30,0.6919145
+finance_en,70,Coordinate descent,30,0.7358720000000001
+finance_en,71,Coordinate descent,30,0.7358720000000001
+finance_en,72,Coordinate descent,30,0.7358720000000001
+finance_en,0,Coordinate descent,30,0.7358720000000001
+finance_en,1,Coordinate descent,30,0.7358720000000001
+finance_en,2,Coordinate descent,30,0.7358720000000001
+finance_en,42,Coordinate descent,30,0.7358720000000001
+finance_en,777,Coordinate descent,30,0.7358720000000001
+finance_en,2024,Coordinate descent,30,0.7358720000000001
+finance_en,123,Coordinate descent,30,0.7358720000000001
+finance_en,13,Coordinate descent,30,0.7358720000000001
+finance_en,99,Coordinate descent,30,0.7358720000000001
+finance_en,100,Coordinate descent,30,0.7358720000000001
+finance_en,314,Coordinate descent,30,0.7358720000000001
+finance_en,75,Coordinate descent,30,0.7358720000000001
+finance_en,76,Coordinate descent,30,0.7358720000000001
+finance_en,80,Coordinate descent,30,0.7358720000000001
+finance_en,67,TPE,10,0.7115825
+finance_en,68,TPE,10,0.7358720000000001
+finance_en,69,TPE,10,0.6520495
+finance_en,70,TPE,10,0.73043525
+finance_en,71,TPE,10,0.7097140000000001
+finance_en,72,TPE,10,0.7358720000000001
+finance_en,0,TPE,10,0.6919145
+finance_en,1,TPE,10,0.6947002499999999
+finance_en,2,TPE,10,0.6954990000000001
+finance_en,42,TPE,10,0.71810425
+finance_en,777,TPE,10,0.7152379999999999
+finance_en,2024,TPE,10,0.73043525
+finance_en,123,TPE,10,0.66839125
+finance_en,13,TPE,10,0.6947002499999999
+finance_en,99,TPE,10,0.7358720000000001
+finance_en,100,TPE,10,0.7097140000000001
+finance_en,314,TPE,10,0.73043525
+finance_en,75,TPE,10,0.7017610000000001
+finance_en,76,TPE,10,0.6919145
+finance_en,80,TPE,10,0.6947002499999999
+finance_en,67,TPE,15,0.7244897499999999
+finance_en,68,TPE,15,0.7358720000000001
+finance_en,69,TPE,15,0.7244897499999999
+finance_en,70,TPE,15,0.73043525
+finance_en,71,TPE,15,0.7152379999999999
+finance_en,72,TPE,15,0.7358720000000001
+finance_en,0,TPE,15,0.6919145
+finance_en,1,TPE,15,0.7244897499999999
+finance_en,2,TPE,15,0.7358720000000001
+finance_en,42,TPE,15,0.71810425
+finance_en,777,TPE,15,0.7152379999999999
+finance_en,2024,TPE,15,0.73043525
+finance_en,123,TPE,15,0.7152379999999999
+finance_en,13,TPE,15,0.7272177499999999
+finance_en,99,TPE,15,0.7358720000000001
+finance_en,100,TPE,15,0.71177875
+finance_en,314,TPE,15,0.73043525
+finance_en,75,TPE,15,0.7206410000000001
+finance_en,76,TPE,15,0.6978525000000001
+finance_en,80,TPE,15,0.7152379999999999
+finance_en,67,TPE,20,0.7272177499999999
+finance_en,68,TPE,20,0.7358720000000001
+finance_en,69,TPE,20,0.7358720000000001
+finance_en,70,TPE,20,0.73043525
+finance_en,71,TPE,20,0.7272177499999999
+finance_en,72,TPE,20,0.7358720000000001
+finance_en,0,TPE,20,0.7272177499999999
+finance_en,1,TPE,20,0.7244897499999999
+finance_en,2,TPE,20,0.7358720000000001
+finance_en,42,TPE,20,0.7358720000000001
+finance_en,777,TPE,20,0.7152379999999999
+finance_en,2024,TPE,20,0.73043525
+finance_en,123,TPE,20,0.7152379999999999
+finance_en,13,TPE,20,0.7272177499999999
+finance_en,99,TPE,20,0.7358720000000001
+finance_en,100,TPE,20,0.71177875
+finance_en,314,TPE,20,0.7358720000000001
+finance_en,75,TPE,20,0.7272177499999999
+finance_en,76,TPE,20,0.7206410000000001
+finance_en,80,TPE,20,0.7152379999999999
+finance_en,67,TPE,25,0.7358720000000001
+finance_en,68,TPE,25,0.7358720000000001
+finance_en,69,TPE,25,0.7358720000000001
+finance_en,70,TPE,25,0.73043525
+finance_en,71,TPE,25,0.7272177499999999
+finance_en,72,TPE,25,0.7358720000000001
+finance_en,0,TPE,25,0.7272177499999999
+finance_en,1,TPE,25,0.7272177499999999
+finance_en,2,TPE,25,0.7358720000000001
+finance_en,42,TPE,25,0.7358720000000001
+finance_en,777,TPE,25,0.7152379999999999
+finance_en,2024,TPE,25,0.73043525
+finance_en,123,TPE,25,0.71815875
+finance_en,13,TPE,25,0.7358720000000001
+finance_en,99,TPE,25,0.7358720000000001
+finance_en,100,TPE,25,0.7152379999999999
+finance_en,314,TPE,25,0.7358720000000001
+finance_en,75,TPE,25,0.7358720000000001
+finance_en,76,TPE,25,0.725257
+finance_en,80,TPE,25,0.71815875
+finance_en,67,TPE,30,0.7358720000000001
+finance_en,68,TPE,30,0.7358720000000001
+finance_en,69,TPE,30,0.7358720000000001
+finance_en,70,TPE,30,0.73043525
+finance_en,71,TPE,30,0.7358720000000001
+finance_en,72,TPE,30,0.7358720000000001
+finance_en,0,TPE,30,0.7272177499999999
+finance_en,1,TPE,30,0.7272177499999999
+finance_en,2,TPE,30,0.7358720000000001
+finance_en,42,TPE,30,0.7358720000000001
+finance_en,777,TPE,30,0.7358720000000001
+finance_en,2024,TPE,30,0.73043525
+finance_en,123,TPE,30,0.7358720000000001
+finance_en,13,TPE,30,0.7358720000000001
+finance_en,99,TPE,30,0.7358720000000001
+finance_en,100,TPE,30,0.7272177499999999
+finance_en,314,TPE,30,0.7358720000000001
+finance_en,75,TPE,30,0.7358720000000001
+finance_en,76,TPE,30,0.725257
+finance_en,80,TPE,30,0.71815875
+finance_en,67,LLM controller,10,0.7272177499999999
+finance_en,68,LLM controller,10,0.7358720000000001
+finance_en,69,LLM controller,10,0.64879825
+finance_en,70,LLM controller,10,0.73043525
+finance_en,71,LLM controller,10,0.7272177499999999
+finance_en,72,LLM controller,10,0.7358720000000001
+finance_en,0,LLM controller,10,0.6919145
+finance_en,1,LLM controller,10,0.6947002499999999
+finance_en,2,LLM controller,10,0.6954990000000001
+finance_en,42,LLM controller,10,0.71810425
+finance_en,777,LLM controller,10,0.7152379999999999
+finance_en,2024,LLM controller,10,0.73043525
+finance_en,123,LLM controller,10,0.66839125
+finance_en,13,LLM controller,10,0.6947002499999999
+finance_en,99,LLM controller,10,0.7358720000000001
+finance_en,100,LLM controller,10,0.7097140000000001
+finance_en,314,LLM controller,10,0.73043525
+finance_en,75,LLM controller,10,0.72874
+finance_en,76,LLM controller,10,0.6947002499999999
+finance_en,80,LLM controller,10,0.685129
+finance_en,67,LLM controller,15,0.7272177499999999
+finance_en,68,LLM controller,15,0.7358720000000001
+finance_en,69,LLM controller,15,0.685129
+finance_en,70,LLM controller,15,0.7358720000000001
+finance_en,71,LLM controller,15,0.7358720000000001
+finance_en,72,LLM controller,15,0.7358720000000001
+finance_en,0,LLM controller,15,0.6919145
+finance_en,1,LLM controller,15,0.6947002499999999
+finance_en,2,LLM controller,15,0.6954990000000001
+finance_en,42,LLM controller,15,0.71810425
+finance_en,777,LLM controller,15,0.7152379999999999
+finance_en,2024,LLM controller,15,0.73043525
+finance_en,123,LLM controller,15,0.6919145
+finance_en,13,LLM controller,15,0.6947002499999999
+finance_en,99,LLM controller,15,0.7358720000000001
+finance_en,100,LLM controller,15,0.7097140000000001
+finance_en,314,LLM controller,15,0.73043525
+finance_en,75,LLM controller,15,0.7358720000000001
+finance_en,76,LLM controller,15,0.7152379999999999
+finance_en,80,LLM controller,15,0.7152379999999999
+finance_en,67,LLM controller,20,0.7272177499999999
+finance_en,68,LLM controller,20,0.7358720000000001
+finance_en,69,LLM controller,20,0.7097140000000001
+finance_en,70,LLM controller,20,0.7358720000000001
+finance_en,71,LLM controller,20,0.7358720000000001
+finance_en,72,LLM controller,20,0.7358720000000001
+finance_en,0,LLM controller,20,0.7244897499999999
+finance_en,1,LLM controller,20,0.6947002499999999
+finance_en,2,LLM controller,20,0.7206410000000001
+finance_en,42,LLM controller,20,0.71810425
+finance_en,777,LLM controller,20,0.7152379999999999
+finance_en,2024,LLM controller,20,0.73043525
+finance_en,123,LLM controller,20,0.725257
+finance_en,13,LLM controller,20,0.6947002499999999
+finance_en,99,LLM controller,20,0.7358720000000001
+finance_en,100,LLM controller,20,0.7097140000000001
+finance_en,314,LLM controller,20,0.73043525
+finance_en,75,LLM controller,20,0.7358720000000001
+finance_en,76,LLM controller,20,0.7152379999999999
+finance_en,80,LLM controller,20,0.7152379999999999
+finance_en,67,LLM controller,25,0.7272177499999999
+finance_en,68,LLM controller,25,0.7358720000000001
+finance_en,69,LLM controller,25,0.7152379999999999
+finance_en,70,LLM controller,25,0.7358720000000001
+finance_en,71,LLM controller,25,0.7358720000000001
+finance_en,72,LLM controller,25,0.7358720000000001
+finance_en,0,LLM controller,25,0.7244897499999999
+finance_en,1,LLM controller,25,0.6947002499999999
+finance_en,2,LLM controller,25,0.7206410000000001
+finance_en,42,LLM controller,25,0.72874
+finance_en,777,LLM controller,25,0.7152379999999999
+finance_en,2024,LLM controller,25,0.73043525
+finance_en,123,LLM controller,25,0.725257
+finance_en,13,LLM controller,25,0.7048375
+finance_en,99,LLM controller,25,0.7358720000000001
+finance_en,100,LLM controller,25,0.7115825
+finance_en,314,LLM controller,25,0.73043525
+finance_en,75,LLM controller,25,0.7358720000000001
+finance_en,76,LLM controller,25,0.7152379999999999
+finance_en,80,LLM controller,25,0.7152379999999999
+finance_en,67,LLM controller,30,0.7272177499999999
+finance_en,68,LLM controller,30,0.7358720000000001
+finance_en,69,LLM controller,30,0.7152379999999999
+finance_en,70,LLM controller,30,0.7358720000000001
+finance_en,71,LLM controller,30,0.7358720000000001
+finance_en,72,LLM controller,30,0.7358720000000001
+finance_en,0,LLM controller,30,0.7244897499999999
+finance_en,1,LLM controller,30,0.6947002499999999
+finance_en,2,LLM controller,30,0.7206410000000001
+finance_en,42,LLM controller,30,0.73043525
+finance_en,777,LLM controller,30,0.7152379999999999
+finance_en,2024,LLM controller,30,0.73043525
+finance_en,123,LLM controller,30,0.725257
+finance_en,13,LLM controller,30,0.7048375
+finance_en,99,LLM controller,30,0.7358720000000001
+finance_en,100,LLM controller,30,0.7206410000000001
+finance_en,314,LLM controller,30,0.73043525
+finance_en,75,LLM controller,30,0.7358720000000001
+finance_en,76,LLM controller,30,0.7152379999999999
+finance_en,80,LLM controller,30,0.7152379999999999
+finance_en,67,Random,10,0.7115825
+finance_en,68,Random,10,0.7358720000000001
+finance_en,69,Random,10,0.6520495
+finance_en,70,Random,10,0.73043525
+finance_en,71,Random,10,0.7097140000000001
+finance_en,72,Random,10,0.7358720000000001
+finance_en,0,Random,10,0.6919145
+finance_en,1,Random,10,0.6947002499999999
+finance_en,2,Random,10,0.6954990000000001
+finance_en,42,Random,10,0.71810425
+finance_en,777,Random,10,0.7152379999999999
+finance_en,2024,Random,10,0.73043525
+finance_en,123,Random,10,0.66839125
+finance_en,13,Random,10,0.6947002499999999
+finance_en,99,Random,10,0.7358720000000001
+finance_en,100,Random,10,0.7097140000000001
+finance_en,314,Random,10,0.73043525
+finance_en,75,Random,10,0.7017610000000001
+finance_en,76,Random,10,0.6919145
+finance_en,80,Random,10,0.6947002499999999
+finance_en,67,Random,15,0.7115825
+finance_en,68,Random,15,0.7358720000000001
+finance_en,69,Random,15,0.6746685000000001
+finance_en,70,Random,15,0.73043525
+finance_en,71,Random,15,0.7097140000000001
+finance_en,72,Random,15,0.7358720000000001
+finance_en,0,Random,15,0.6919145
+finance_en,1,Random,15,0.6947002499999999
+finance_en,2,Random,15,0.6954990000000001
+finance_en,42,Random,15,0.71810425
+finance_en,777,Random,15,0.7152379999999999
+finance_en,2024,Random,15,0.73043525
+finance_en,123,Random,15,0.6919145
+finance_en,13,Random,15,0.6947002499999999
+finance_en,99,Random,15,0.7358720000000001
+finance_en,100,Random,15,0.7097140000000001
+finance_en,314,Random,15,0.73043525
+finance_en,75,Random,15,0.7017610000000001
+finance_en,76,Random,15,0.6919145
+finance_en,80,Random,15,0.72874
+finance_en,67,Random,20,0.7115825
+finance_en,68,Random,20,0.7358720000000001
+finance_en,69,Random,20,0.6746685000000001
+finance_en,70,Random,20,0.73043525
+finance_en,71,Random,20,0.7206410000000001
+finance_en,72,Random,20,0.7358720000000001
+finance_en,0,Random,20,0.7244897499999999
+finance_en,1,Random,20,0.6947002499999999
+finance_en,2,Random,20,0.7206410000000001
+finance_en,42,Random,20,0.71810425
+finance_en,777,Random,20,0.7152379999999999
+finance_en,2024,Random,20,0.73043525
+finance_en,123,Random,20,0.725257
+finance_en,13,Random,20,0.6947002499999999
+finance_en,99,Random,20,0.7358720000000001
+finance_en,100,Random,20,0.7097140000000001
+finance_en,314,Random,20,0.73043525
+finance_en,75,Random,20,0.7017610000000001
+finance_en,76,Random,20,0.7206410000000001
+finance_en,80,Random,20,0.72874
+finance_en,67,Random,25,0.7115825
+finance_en,68,Random,25,0.7358720000000001
+finance_en,69,Random,25,0.688092
+finance_en,70,Random,25,0.73043525
+finance_en,71,Random,25,0.7206410000000001
+finance_en,72,Random,25,0.7358720000000001
+finance_en,0,Random,25,0.7244897499999999
+finance_en,1,Random,25,0.6947002499999999
+finance_en,2,Random,25,0.7206410000000001
+finance_en,42,Random,25,0.72874
+finance_en,777,Random,25,0.7152379999999999
+finance_en,2024,Random,25,0.73043525
+finance_en,123,Random,25,0.725257
+finance_en,13,Random,25,0.7048375
+finance_en,99,Random,25,0.7358720000000001
+finance_en,100,Random,25,0.7115825
+finance_en,314,Random,25,0.73043525
+finance_en,75,Random,25,0.7017610000000001
+finance_en,76,Random,25,0.7206410000000001
+finance_en,80,Random,25,0.72874
+finance_en,67,Random,30,0.7115825
+finance_en,68,Random,30,0.7358720000000001
+finance_en,69,Random,30,0.688092
+finance_en,70,Random,30,0.73043525
+finance_en,71,Random,30,0.7206410000000001
+finance_en,72,Random,30,0.7358720000000001
+finance_en,0,Random,30,0.7244897499999999
+finance_en,1,Random,30,0.6947002499999999
+finance_en,2,Random,30,0.7206410000000001
+finance_en,42,Random,30,0.73043525
+finance_en,777,Random,30,0.7152379999999999
+finance_en,2024,Random,30,0.73043525
+finance_en,123,Random,30,0.725257
+finance_en,13,Random,30,0.7048375
+finance_en,99,Random,30,0.7358720000000001
+finance_en,100,Random,30,0.7206410000000001
+finance_en,314,Random,30,0.73043525
+finance_en,75,Random,30,0.7017610000000001
+finance_en,76,Random,30,0.7206410000000001
+finance_en,80,Random,30,0.72874
+techslides,67,CHART,10,0.74772525
+techslides,68,CHART,10,0.7578425
+techslides,69,CHART,10,0.74772525
+techslides,70,CHART,10,0.7578425
+techslides,71,CHART,10,0.74772525
+techslides,72,CHART,10,0.7578425
+techslides,0,CHART,10,0.7516279999999997
+techslides,1,CHART,10,0.751147
+techslides,2,CHART,10,0.7578425
+techslides,42,CHART,10,0.7653894999999998
+techslides,777,CHART,10,0.7419429999999998
+techslides,2024,CHART,10,0.7578425
+techslides,123,CHART,10,0.7342584999999999
+techslides,13,CHART,10,0.7329777499999999
+techslides,99,CHART,10,0.7578425
+techslides,100,CHART,10,0.7578425
+techslides,314,CHART,10,0.7531145000000001
+techslides,75,CHART,10,0.74772525
+techslides,76,CHART,10,0.74772525
+techslides,80,CHART,10,0.7579972499999998
+techslides,67,CHART,15,0.74772525
+techslides,68,CHART,15,0.7653894999999998
+techslides,69,CHART,15,0.75428825
+techslides,70,CHART,15,0.7578425
+techslides,71,CHART,15,0.7653894999999998
+techslides,72,CHART,15,0.7578425
+techslides,0,CHART,15,0.7578425
+techslides,1,CHART,15,0.7579972499999998
+techslides,2,CHART,15,0.7578425
+techslides,42,CHART,15,0.7653894999999998
+techslides,777,CHART,15,0.74772525
+techslides,2024,CHART,15,0.7578425
+techslides,123,CHART,15,0.7516279999999997
+techslides,13,CHART,15,0.752016
+techslides,99,CHART,15,0.7578425
+techslides,100,CHART,15,0.7578425
+techslides,314,CHART,15,0.7531145000000001
+techslides,75,CHART,15,0.74772525
+techslides,76,CHART,15,0.7490114999999998
+techslides,80,CHART,15,0.7579972499999998
+techslides,67,CHART,20,0.74772525
+techslides,68,CHART,20,0.7653894999999998
+techslides,69,CHART,20,0.7653894999999998
+techslides,70,CHART,20,0.7653894999999998
+techslides,71,CHART,20,0.7653894999999998
+techslides,72,CHART,20,0.7578425
+techslides,0,CHART,20,0.7653894999999998
+techslides,1,CHART,20,0.7579972499999998
+techslides,2,CHART,20,0.7578425
+techslides,42,CHART,20,0.7653894999999998
+techslides,777,CHART,20,0.7653894999999998
+techslides,2024,CHART,20,0.7578425
+techslides,123,CHART,20,0.7653894999999998
+techslides,13,CHART,20,0.752016
+techslides,99,CHART,20,0.7578425
+techslides,100,CHART,20,0.7578425
+techslides,314,CHART,20,0.7531145000000001
+techslides,75,CHART,20,0.7578425
+techslides,76,CHART,20,0.7653894999999998
+techslides,80,CHART,20,0.7579972499999998
+techslides,67,CHART,25,0.752016
+techslides,68,CHART,25,0.7653894999999998
+techslides,69,CHART,25,0.7653894999999998
+techslides,70,CHART,25,0.7653894999999998
+techslides,71,CHART,25,0.7653894999999998
+techslides,72,CHART,25,0.7578425
+techslides,0,CHART,25,0.7653894999999998
+techslides,1,CHART,25,0.7653894999999998
+techslides,2,CHART,25,0.7653894999999998
+techslides,42,CHART,25,0.7653894999999998
+techslides,777,CHART,25,0.7653894999999998
+techslides,2024,CHART,25,0.7578425
+techslides,123,CHART,25,0.7653894999999998
+techslides,13,CHART,25,0.7653894999999998
+techslides,99,CHART,25,0.7578425
+techslides,100,CHART,25,0.7578425
+techslides,314,CHART,25,0.7531145000000001
+techslides,75,CHART,25,0.7653894999999998
+techslides,76,CHART,25,0.7653894999999998
+techslides,80,CHART,25,0.7579972499999998
+techslides,67,CHART,30,0.752016
+techslides,68,CHART,30,0.7653894999999998
+techslides,69,CHART,30,0.7653894999999998
+techslides,70,CHART,30,0.7653894999999998
+techslides,71,CHART,30,0.7653894999999998
+techslides,72,CHART,30,0.7578425
+techslides,0,CHART,30,0.7653894999999998
+techslides,1,CHART,30,0.7653894999999998
+techslides,2,CHART,30,0.7653894999999998
+techslides,42,CHART,30,0.7653894999999998
+techslides,777,CHART,30,0.7653894999999998
+techslides,2024,CHART,30,0.7578425
+techslides,123,CHART,30,0.7653894999999998
+techslides,13,CHART,30,0.7653894999999998
+techslides,99,CHART,30,0.7653894999999998
+techslides,100,CHART,30,0.7578425
+techslides,314,CHART,30,0.7531145000000001
+techslides,75,CHART,30,0.7653894999999998
+techslides,76,CHART,30,0.7653894999999998
+techslides,80,CHART,30,0.75921025
+techslides,67,Coordinate descent,10,0.7490114999999998
+techslides,68,Coordinate descent,10,0.7653894999999998
+techslides,69,Coordinate descent,10,0.7482172500000001
+techslides,70,Coordinate descent,10,0.751147
+techslides,71,Coordinate descent,10,0.752016
+techslides,72,Coordinate descent,10,0.7653894999999998
+techslides,0,Coordinate descent,10,0.7443979999999999
+techslides,1,Coordinate descent,10,0.7548170000000001
+techslides,2,Coordinate descent,10,0.7347252499999999
+techslides,42,Coordinate descent,10,0.752016
+techslides,777,Coordinate descent,10,0.7490114999999998
+techslides,2024,Coordinate descent,10,0.752016
+techslides,123,Coordinate descent,10,0.7482172500000001
+techslides,13,Coordinate descent,10,0.7352850000000001
+techslides,99,Coordinate descent,10,0.7653894999999998
+techslides,100,Coordinate descent,10,0.752016
+techslides,314,Coordinate descent,10,0.7531145000000001
+techslides,75,Coordinate descent,10,0.7653894999999998
+techslides,76,Coordinate descent,10,0.75428825
+techslides,80,Coordinate descent,10,0.7579972499999998
+techslides,67,Coordinate descent,15,0.752016
+techslides,68,Coordinate descent,15,0.7653894999999998
+techslides,69,Coordinate descent,15,0.75921025
+techslides,70,Coordinate descent,15,0.7653894999999998
+techslides,71,Coordinate descent,15,0.7578425
+techslides,72,Coordinate descent,15,0.7653894999999998
+techslides,0,Coordinate descent,15,0.746112
+techslides,1,Coordinate descent,15,0.7548170000000001
+techslides,2,Coordinate descent,15,0.752016
+techslides,42,Coordinate descent,15,0.7578425
+techslides,777,Coordinate descent,15,0.752016
+techslides,2024,Coordinate descent,15,0.7578425
+techslides,123,Coordinate descent,15,0.75921025
+techslides,13,Coordinate descent,15,0.751147
+techslides,99,Coordinate descent,15,0.7653894999999998
+techslides,100,Coordinate descent,15,0.7578425
+techslides,314,Coordinate descent,15,0.7548170000000001
+techslides,75,Coordinate descent,15,0.7653894999999998
+techslides,76,Coordinate descent,15,0.75921025
+techslides,80,Coordinate descent,15,0.75921025
+techslides,67,Coordinate descent,20,0.7653894999999998
+techslides,68,Coordinate descent,20,0.7653894999999998
+techslides,69,Coordinate descent,20,0.75921025
+techslides,70,Coordinate descent,20,0.7653894999999998
+techslides,71,Coordinate descent,20,0.7653894999999998
+techslides,72,Coordinate descent,20,0.7653894999999998
+techslides,0,Coordinate descent,20,0.746112
+techslides,1,Coordinate descent,20,0.75921025
+techslides,2,Coordinate descent,20,0.7653894999999998
+techslides,42,Coordinate descent,20,0.7653894999999998
+techslides,777,Coordinate descent,20,0.7653894999999998
+techslides,2024,Coordinate descent,20,0.7653894999999998
+techslides,123,Coordinate descent,20,0.75921025
+techslides,13,Coordinate descent,20,0.7653894999999998
+techslides,99,Coordinate descent,20,0.7653894999999998
+techslides,100,Coordinate descent,20,0.7653894999999998
+techslides,314,Coordinate descent,20,0.75921025
+techslides,75,Coordinate descent,20,0.7653894999999998
+techslides,76,Coordinate descent,20,0.75921025
+techslides,80,Coordinate descent,20,0.75921025
+techslides,67,Coordinate descent,25,0.7653894999999998
+techslides,68,Coordinate descent,25,0.7653894999999998
+techslides,69,Coordinate descent,25,0.75921025
+techslides,70,Coordinate descent,25,0.7653894999999998
+techslides,71,Coordinate descent,25,0.7653894999999998
+techslides,72,Coordinate descent,25,0.7653894999999998
+techslides,0,Coordinate descent,25,0.75116225
+techslides,1,Coordinate descent,25,0.75921025
+techslides,2,Coordinate descent,25,0.7653894999999998
+techslides,42,Coordinate descent,25,0.7653894999999998
+techslides,777,Coordinate descent,25,0.7653894999999998
+techslides,2024,Coordinate descent,25,0.7653894999999998
+techslides,123,Coordinate descent,25,0.75921025
+techslides,13,Coordinate descent,25,0.7653894999999998
+techslides,99,Coordinate descent,25,0.7653894999999998
+techslides,100,Coordinate descent,25,0.7653894999999998
+techslides,314,Coordinate descent,25,0.75921025
+techslides,75,Coordinate descent,25,0.7653894999999998
+techslides,76,Coordinate descent,25,0.75921025
+techslides,80,Coordinate descent,25,0.75921025
+techslides,67,Coordinate descent,30,0.7653894999999998
+techslides,68,Coordinate descent,30,0.7653894999999998
+techslides,69,Coordinate descent,30,0.75921025
+techslides,70,Coordinate descent,30,0.7653894999999998
+techslides,71,Coordinate descent,30,0.7653894999999998
+techslides,72,Coordinate descent,30,0.7653894999999998
+techslides,0,Coordinate descent,30,0.75116225
+techslides,1,Coordinate descent,30,0.75921025
+techslides,2,Coordinate descent,30,0.7653894999999998
+techslides,42,Coordinate descent,30,0.7653894999999998
+techslides,777,Coordinate descent,30,0.7653894999999998
+techslides,2024,Coordinate descent,30,0.7653894999999998
+techslides,123,Coordinate descent,30,0.75921025
+techslides,13,Coordinate descent,30,0.7653894999999998
+techslides,99,Coordinate descent,30,0.7653894999999998
+techslides,100,Coordinate descent,30,0.7653894999999998
+techslides,314,Coordinate descent,30,0.75921025
+techslides,75,Coordinate descent,30,0.7653894999999998
+techslides,76,Coordinate descent,30,0.75921025
+techslides,80,Coordinate descent,30,0.75921025
+techslides,67,TPE,10,0.74376075
+techslides,68,TPE,10,0.7578425
+techslides,69,TPE,10,0.7443837499999999
+techslides,70,TPE,10,0.74436475
+techslides,71,TPE,10,0.74772525
+techslides,72,TPE,10,0.7578425
+techslides,0,TPE,10,0.7443979999999999
+techslides,1,TPE,10,0.7359545
+techslides,2,TPE,10,0.73761375
+techslides,42,TPE,10,0.74772525
+techslides,777,TPE,10,0.7453770000000002
+techslides,2024,TPE,10,0.751147
+techslides,123,TPE,10,0.7282310000000001
+techslides,13,TPE,10,0.7381749999999999
+techslides,99,TPE,10,0.7578425
+techslides,100,TPE,10,0.74772525
+techslides,314,TPE,10,0.7531145000000001
+techslides,75,TPE,10,0.7531145000000001
+techslides,76,TPE,10,0.75104425
+techslides,80,TPE,10,0.7579972499999998
+techslides,67,TPE,15,0.74376075
+techslides,68,TPE,15,0.7578425
+techslides,69,TPE,15,0.7490114999999998
+techslides,70,TPE,15,0.7443837499999999
+techslides,71,TPE,15,0.751147
+techslides,72,TPE,15,0.7653894999999998
+techslides,0,TPE,15,0.746112
+techslides,1,TPE,15,0.742231
+techslides,2,TPE,15,0.75428825
+techslides,42,TPE,15,0.7489767500000001
+techslides,777,TPE,15,0.7453770000000002
+techslides,2024,TPE,15,0.751147
+techslides,123,TPE,15,0.75921025
+techslides,13,TPE,15,0.75921025
+techslides,99,TPE,15,0.7653894999999998
+techslides,100,TPE,15,0.7516279999999997
+techslides,314,TPE,15,0.75921025
+techslides,75,TPE,15,0.7531145000000001
+techslides,76,TPE,15,0.75116225
+techslides,80,TPE,15,0.7579972499999998
+techslides,67,TPE,20,0.75921025
+techslides,68,TPE,20,0.7578425
+techslides,69,TPE,20,0.7490114999999998
+techslides,70,TPE,20,0.7490114999999998
+techslides,71,TPE,20,0.7578425
+techslides,72,TPE,20,0.7653894999999998
+techslides,0,TPE,20,0.746112
+techslides,1,TPE,20,0.7548170000000001
+techslides,2,TPE,20,0.7579972499999998
+techslides,42,TPE,20,0.7516279999999997
+techslides,777,TPE,20,0.75116225
+techslides,2024,TPE,20,0.7578425
+techslides,123,TPE,20,0.75921025
+techslides,13,TPE,20,0.75921025
+techslides,99,TPE,20,0.7653894999999998
+techslides,100,TPE,20,0.7516279999999997
+techslides,314,TPE,20,0.75921025
+techslides,75,TPE,20,0.7548170000000001
+techslides,76,TPE,20,0.75116225
+techslides,80,TPE,20,0.7579972499999998
+techslides,67,TPE,25,0.75921025
+techslides,68,TPE,25,0.7578425
+techslides,69,TPE,25,0.7653894999999998
+techslides,70,TPE,25,0.7490114999999998
+techslides,71,TPE,25,0.7578425
+techslides,72,TPE,25,0.7653894999999998
+techslides,0,TPE,25,0.746112
+techslides,1,TPE,25,0.7579972499999998
+techslides,2,TPE,25,0.75921025
+techslides,42,TPE,25,0.7516279999999997
+techslides,777,TPE,25,0.75116225
+techslides,2024,TPE,25,0.7653894999999998
+techslides,123,TPE,25,0.75921025
+techslides,13,TPE,25,0.75921025
+techslides,99,TPE,25,0.7653894999999998
+techslides,100,TPE,25,0.7516279999999997
+techslides,314,TPE,25,0.75921025
+techslides,75,TPE,25,0.7579972499999998
+techslides,76,TPE,25,0.7579972499999998
+techslides,80,TPE,25,0.7579972499999998
+techslides,67,TPE,30,0.75921025
+techslides,68,TPE,30,0.7578425
+techslides,69,TPE,30,0.7653894999999998
+techslides,70,TPE,30,0.7516279999999997
+techslides,71,TPE,30,0.7653894999999998
+techslides,72,TPE,30,0.7653894999999998
+techslides,0,TPE,30,0.7653894999999998
+techslides,1,TPE,30,0.75921025
+techslides,2,TPE,30,0.75921025
+techslides,42,TPE,30,0.7578425
+techslides,777,TPE,30,0.75921025
+techslides,2024,TPE,30,0.7653894999999998
+techslides,123,TPE,30,0.75921025
+techslides,13,TPE,30,0.75921025
+techslides,99,TPE,30,0.7653894999999998
+techslides,100,TPE,30,0.752016
+techslides,314,TPE,30,0.75921025
+techslides,75,TPE,30,0.75921025
+techslides,76,TPE,30,0.7579972499999998
+techslides,80,TPE,30,0.7579972499999998
+techslides,67,LLM controller,10,0.7516279999999997
+techslides,68,LLM controller,10,0.7653894999999998
+techslides,69,LLM controller,10,0.7489767500000001
+techslides,70,LLM controller,10,0.7653894999999998
+techslides,71,LLM controller,10,0.7516279999999997
+techslides,72,LLM controller,10,0.7653894999999998
+techslides,0,LLM controller,10,0.7485269999999999
+techslides,1,LLM controller,10,0.7547994999999998
+techslides,2,LLM controller,10,0.7653894999999998
+techslides,42,LLM controller,10,0.74772525
+techslides,777,LLM controller,10,0.7490114999999998
+techslides,2024,LLM controller,10,0.7516279999999997
+techslides,123,LLM controller,10,0.74772525
+techslides,13,LLM controller,10,0.7482172500000001
+techslides,99,LLM controller,10,0.7578425
+techslides,100,LLM controller,10,0.7578425
+techslides,314,LLM controller,10,0.7548170000000001
+techslides,75,LLM controller,10,0.7218687500000001
+techslides,76,LLM controller,10,0.7579972499999998
+techslides,80,LLM controller,10,0.7579972499999998
+techslides,67,LLM controller,15,0.7516279999999997
+techslides,68,LLM controller,15,0.7653894999999998
+techslides,69,LLM controller,15,0.7489767500000001
+techslides,70,LLM controller,15,0.7653894999999998
+techslides,71,LLM controller,15,0.752016
+techslides,72,LLM controller,15,0.7653894999999998
+techslides,0,LLM controller,15,0.7579972499999998
+techslides,1,LLM controller,15,0.7579972499999998
+techslides,2,LLM controller,15,0.7653894999999998
+techslides,42,LLM controller,15,0.7516279999999997
+techslides,777,LLM controller,15,0.752016
+techslides,2024,LLM controller,15,0.752016
+techslides,123,LLM controller,15,0.74772525
+techslides,13,LLM controller,15,0.75921025
+techslides,99,LLM controller,15,0.7653894999999998
+techslides,100,LLM controller,15,0.7653894999999998
+techslides,314,LLM controller,15,0.75921025
+techslides,75,LLM controller,15,0.7442617499999998
+techslides,76,LLM controller,15,0.75921025
+techslides,80,LLM controller,15,0.75921025
+techslides,67,LLM controller,20,0.7516279999999997
+techslides,68,LLM controller,20,0.7653894999999998
+techslides,69,LLM controller,20,0.7516279999999997
+techslides,70,LLM controller,20,0.7653894999999998
+techslides,71,LLM controller,20,0.752016
+techslides,72,LLM controller,20,0.7653894999999998
+techslides,0,LLM controller,20,0.75921025
+techslides,1,LLM controller,20,0.7579972499999998
+techslides,2,LLM controller,20,0.7653894999999998
+techslides,42,LLM controller,20,0.7516279999999997
+techslides,777,LLM controller,20,0.7578425
+techslides,2024,LLM controller,20,0.752016
+techslides,123,LLM controller,20,0.74772525
+techslides,13,LLM controller,20,0.75921025
+techslides,99,LLM controller,20,0.7653894999999998
+techslides,100,LLM controller,20,0.7653894999999998
+techslides,314,LLM controller,20,0.75921025
+techslides,75,LLM controller,20,0.7489767500000001
+techslides,76,LLM controller,20,0.75921025
+techslides,80,LLM controller,20,0.75921025
+techslides,67,LLM controller,25,0.7516279999999997
+techslides,68,LLM controller,25,0.7653894999999998
+techslides,69,LLM controller,25,0.7516279999999997
+techslides,70,LLM controller,25,0.7653894999999998
+techslides,71,LLM controller,25,0.752016
+techslides,72,LLM controller,25,0.7653894999999998
+techslides,0,LLM controller,25,0.75921025
+techslides,1,LLM controller,25,0.75921025
+techslides,2,LLM controller,25,0.7653894999999998
+techslides,42,LLM controller,25,0.75921025
+techslides,777,LLM controller,25,0.7653894999999998
+techslides,2024,LLM controller,25,0.7653894999999998
+techslides,123,LLM controller,25,0.75116225
+techslides,13,LLM controller,25,0.75921025
+techslides,99,LLM controller,25,0.7653894999999998
+techslides,100,LLM controller,25,0.7653894999999998
+techslides,314,LLM controller,25,0.75921025
+techslides,75,LLM controller,25,0.7516279999999997
+techslides,76,LLM controller,25,0.75921025
+techslides,80,LLM controller,25,0.75921025
+techslides,67,LLM controller,30,0.7516279999999997
+techslides,68,LLM controller,30,0.7653894999999998
+techslides,69,LLM controller,30,0.7516279999999997
+techslides,70,LLM controller,30,0.7653894999999998
+techslides,71,LLM controller,30,0.752016
+techslides,72,LLM controller,30,0.7653894999999998
+techslides,0,LLM controller,30,0.75921025
+techslides,1,LLM controller,30,0.75921025
+techslides,2,LLM controller,30,0.7653894999999998
+techslides,42,LLM controller,30,0.75921025
+techslides,777,LLM controller,30,0.7653894999999998
+techslides,2024,LLM controller,30,0.7653894999999998
+techslides,123,LLM controller,30,0.75116225
+techslides,13,LLM controller,30,0.75921025
+techslides,99,LLM controller,30,0.7653894999999998
+techslides,100,LLM controller,30,0.7653894999999998
+techslides,314,LLM controller,30,0.7653894999999998
+techslides,75,LLM controller,30,0.7516279999999997
+techslides,76,LLM controller,30,0.75921025
+techslides,80,LLM controller,30,0.75921025
+techslides,67,Random,10,0.74376075
+techslides,68,Random,10,0.7578425
+techslides,69,Random,10,0.7443837499999999
+techslides,70,Random,10,0.74436475
+techslides,71,Random,10,0.74772525
+techslides,72,Random,10,0.7578425
+techslides,0,Random,10,0.7443979999999999
+techslides,1,Random,10,0.7359545
+techslides,2,Random,10,0.73761375
+techslides,42,Random,10,0.74772525
+techslides,777,Random,10,0.7453770000000002
+techslides,2024,Random,10,0.751147
+techslides,123,Random,10,0.7282310000000001
+techslides,13,Random,10,0.7381749999999999
+techslides,99,Random,10,0.7578425
+techslides,100,Random,10,0.74772525
+techslides,314,Random,10,0.7531145000000001
+techslides,75,Random,10,0.7531145000000001
+techslides,76,Random,10,0.75104425
+techslides,80,Random,10,0.7579972499999998
+techslides,67,Random,15,0.74376075
+techslides,68,Random,15,0.7578425
+techslides,69,Random,15,0.7443837499999999
+techslides,70,Random,15,0.74436475
+techslides,71,Random,15,0.74772525
+techslides,72,Random,15,0.7578425
+techslides,0,Random,15,0.7443979999999999
+techslides,1,Random,15,0.7359545
+techslides,2,Random,15,0.73761375
+techslides,42,Random,15,0.7485269999999999
+techslides,777,Random,15,0.7490114999999998
+techslides,2024,Random,15,0.75428825
+techslides,123,Random,15,0.7282310000000001
+techslides,13,Random,15,0.7381749999999999
+techslides,99,Random,15,0.7578425
+techslides,100,Random,15,0.74772525
+techslides,314,Random,15,0.7531145000000001
+techslides,75,Random,15,0.7531145000000001
+techslides,76,Random,15,0.7547994999999998
+techslides,80,Random,15,0.7653894999999998
+techslides,67,Random,20,0.74376075
+techslides,68,Random,20,0.7578425
+techslides,69,Random,20,0.7443837499999999
+techslides,70,Random,20,0.74436475
+techslides,71,Random,20,0.74772525
+techslides,72,Random,20,0.7578425
+techslides,0,Random,20,0.7579972499999998
+techslides,1,Random,20,0.7443979999999999
+techslides,2,Random,20,0.7395467499999999
+techslides,42,Random,20,0.7485269999999999
+techslides,777,Random,20,0.7490114999999998
+techslides,2024,Random,20,0.75428825
+techslides,123,Random,20,0.751147
+techslides,13,Random,20,0.7531145000000001
+techslides,99,Random,20,0.7578425
+techslides,100,Random,20,0.74772525
+techslides,314,Random,20,0.7531145000000001
+techslides,75,Random,20,0.7531145000000001
+techslides,76,Random,20,0.7547994999999998
+techslides,80,Random,20,0.7653894999999998
+techslides,67,Random,25,0.74376075
+techslides,68,Random,25,0.7578425
+techslides,69,Random,25,0.7502657500000001
+techslides,70,Random,25,0.7467275
+techslides,71,Random,25,0.7516279999999997
+techslides,72,Random,25,0.7578425
+techslides,0,Random,25,0.7579972499999998
+techslides,1,Random,25,0.7443979999999999
+techslides,2,Random,25,0.7395467499999999
+techslides,42,Random,25,0.7653894999999998
+techslides,777,Random,25,0.7490114999999998
+techslides,2024,Random,25,0.75428825
+techslides,123,Random,25,0.751147
+techslides,13,Random,25,0.7531145000000001
+techslides,99,Random,25,0.7578425
+techslides,100,Random,25,0.74772525
+techslides,314,Random,25,0.75428825
+techslides,75,Random,25,0.7531145000000001
+techslides,76,Random,25,0.7547994999999998
+techslides,80,Random,25,0.7653894999999998
+techslides,67,Random,30,0.74376075
+techslides,68,Random,30,0.7578425
+techslides,69,Random,30,0.7502657500000001
+techslides,70,Random,30,0.7467275
+techslides,71,Random,30,0.7516279999999997
+techslides,72,Random,30,0.7578425
+techslides,0,Random,30,0.7579972499999998
+techslides,1,Random,30,0.7443979999999999
+techslides,2,Random,30,0.7419429999999998
+techslides,42,Random,30,0.7653894999999998
+techslides,777,Random,30,0.7547994999999998
+techslides,2024,Random,30,0.75428825
+techslides,123,Random,30,0.751147
+techslides,13,Random,30,0.7531145000000001
+techslides,99,Random,30,0.7578425
+techslides,100,Random,30,0.74772525
+techslides,314,Random,30,0.75428825
+techslides,75,Random,30,0.7531145000000001
+techslides,76,Random,30,0.7547994999999998
+techslides,80,Random,30,0.7653894999999998

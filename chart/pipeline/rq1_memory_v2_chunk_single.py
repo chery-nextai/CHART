@@ -17,7 +17,7 @@
 ============================================
 原 5 槽 = 3 利用 + 1 探索（最大化到最近观测点的距离）+ 1 安全随机。单点模式按既定
 口径改为**每步取 utility 最高者**：探索槽与安全随机槽都不存在，探索性只剩 utility 里的
-`EXPLORE_LAMBDA * explore` 距离项。jit 与 jit_no_rules 的差异被压缩到只剩语义规则
+`EXPLORE_LAMBDA * explore` 距离项。旧版语义规则修正项已移除。
 修正项，解读时必须按此口径说明。
 """
 
@@ -55,7 +55,7 @@ class SingleStepMemory(TopUtilityMemoryMixin, search.MemoryV2):
 
 
 class SingleStepNoRulesMemory(TopUtilityMemoryMixin, search.MemoryV2):
-    """`jit_no_rules` 臂：禁用语义规则蒸馏（同 `six.NoRulesMemory`）+ 每步 top-1。"""
+    """`jit` 臂：禁用语义规则蒸馏（同 `six.NoRulesMemory`）+ 每步 top-1。"""
 
     def distill(self, round_number: int) -> list[dict[str, Any]]:
         del round_number
@@ -102,7 +102,7 @@ def install(*, six_module: Any = None, decision_thinking: bool = True) -> dict[s
     SingleStepLLMController.request_extra = (
         None if decision_thinking else {"enable_thinking": False}
     )
-    # six.run_policy：jit 走 `search.MemoryV2()`，jit_no_rules 走模块级
+    # six.run_policy：jit 走模块级 NoRulesMemory
     # `NoRulesMemory()`，所以补丁要分别打在 search 与 six 上。
     search.MemoryV2 = SingleStepMemory
     if six_module is not None:

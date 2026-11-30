@@ -59,7 +59,7 @@ PROJECT = Path(__file__).resolve().parents[2]
 
 DEFAULT_RUN_ID = "20261015_jev_initial_batch_repeat6_q50_budget30"
 DEFAULT_CACHE_SOURCE = "20261012_jev_support_6seed_no_rules_llm_q50_budget30"
-ALL_POLICIES = ("jit", "jit_no_rules", "random", "llm", "coordinate_descent", "tpe")
+ALL_POLICIES = ("jit", "random", "llm", "coordinate_descent", "tpe")
 REWARD_KEY = "mean_jev_support"
 # 评分口径为 RDS（双题复合判题奖励），题面与聚合见 chart/pipeline/rds_reward.py。
 # 两个 schema 有明确分工：
@@ -717,8 +717,6 @@ def run_policy(
     by_id = {cfg.config_id: cfg for cfg in candidates}
     memory: search.MemoryV2 | None = None
     if policy == "jit":
-        memory = search.MemoryV2()
-    elif policy == "jit_no_rules":
         memory = NoRulesMemory()
     controller: Any = None
     if policy == "coordinate_descent":
@@ -744,7 +742,7 @@ def run_policy(
                     cfg.config_id: {"selection": "shared_seeded_maximin"} for cfg in batch
                 }
                 decision_seconds = 0.0
-            elif policy in ("jit", "jit_no_rules"):
+            elif policy == "jit":
                 assert memory is not None
                 started = time.perf_counter()
                 batch, diagnostics = memory.select_jit(

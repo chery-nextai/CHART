@@ -10,7 +10,7 @@ TEXT_TOPK="${TEXT_TOPK:-}"         # 空=全量 5,10,20,40
 IMAGE_TOPK="${IMAGE_TOPK:-}"       # 空=全量 0,1,3,5,10,20
 CHUNKS="${CHUNKS:-}"               # 空=全量 64,128,256,512
 BACKENDS="${BACKENDS:-}"           # 空=全量 jina_nano,jina_small,qwen3_vl_2b
-POLICIES="${POLICIES:-}"           # 空=六策略全跑；或 llm,jit,random,tpe,...
+POLICIES="${POLICIES:-}"           # 空=五策略全跑；或 llm,jit,random,tpe,...
 
 [[ -f .env ]] || { echo "缺少 .env：cp .env.example .env 后填写端点与密钥" >&2; exit 1; }
 set -a; . ./.env; set +a                      # 端点 / 密钥 / 模型都在这，已 gitignore

@@ -96,52 +96,133 @@ These are the complete **20-seed** results. CHART's mean Reward@30 is higher tha
 
 ## 🔧 Getting started
 
-### 1. Install
+Clone the repository and enter its root directory.
 
 ```bash
 git clone https://github.com/chery-nextai/CHART.git chart
 cd chart
+```
+
+### Verify recorded results offline
+
+With Python 3.10 or newer, run:
+
+```bash
+python3 scripts/verify_results.py
+```
+
+The standard library is sufficient. The script reads
+`results/recorded_checkpoints.csv`, recomputes dataset statistics and equal-weight
+macro-averages across matched seeds, checks the supplied reference means and
+sample standard deviations, and writes CSV tables and `main_table.txt` to
+`results/recomputed/`. There are 1,500 recorded dataset-level observations:
+3 datasets x 20 seeds x 5 methods x 5 checkpoints. The inputs are recorded
+best-so-far rewards, not new model outputs. `results/PROVENANCE.json` describes
+the policy mapping and aggregation. This verifies reported numerical summaries;
+it does not rerun the search policies or regenerate missing per-step trajectories.
+
+### Set up an online search
+
+The search code requires a prepared corpus, 15 Elasticsearch indexes per dataset,
+local embedding weights, a vision endpoint, and access to the original judge.
+Full corpora, weights, indexes, and credentials are not part of this archive.
+The original judge and corpus snapshots must be provisioned separately.
+
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 cp .env.example .env
 ```
 
-Set `.env` with model endpoints, credentials, corpus paths, Elasticsearch, and local embedding paths. The example file lists the variables. Running a search also requires these services and prepared indexes.
+Fill `.env` locally. Do not publish that file. Keep the Elasticsearch client and
+server versions compatible. The supplied requirements specify dependency ranges,
+not a tested full-environment lockfile; provisioning model runtimes depends on
+the target GPU and installed model implementations.
 
-### 2. Prepare data and indexes
+The historical evaluator identifier is `Jev_AO` in the frozen run configuration.
+An equivalent externally accessible endpoint is not bundled. Configure the actual
+judge URL, model identifier and credentials independently. The `openai_chat`
+adapter is available for experiments with a substitute judge, but such outputs
+are not a reproduction of the original reward surface or reported scores.
 
-The repository includes **50-question subsets**, but not source documents, images, model weights, or indexes. Obtain each corpus under its license and prepare 15 indexes per dataset: 12 text and 3 image indexes.
+### Prepare data and indexes
+
+The fixed 50-question panels with reference answers are included under
+`datasets/ao_ready_v1_subsets/<dataset>/qa_screened50.json`.
+These normalized files have been checked against the supplied original-name panels.
+
+Original dataset resources:
+
+- Pharma: https://huggingface.co/datasets/vidore/vidore_v3_pharmaceuticals
+- Finance: https://huggingface.co/datasets/vidore/vidore_v3_finance_en
+- TechSlides: https://huggingface.co/datasets/Ahren09/REAL-MM-RAG_TechSlides
+
+Obtain these resources under their publishers' terms. For the online code, convert
+the corpus to a JSON list of pages. Each page needs a stable string `id`, extracted
+text in `content`, and an accessible local `image_path`. Preserve the page IDs
+needed by the question panels. The full raw-to-corpus conversion and original
+corpus snapshots are not included; this is a prerequisite for fresh online runs.
+
+Set `CHART_AO_CORPUS_DIR_TECHSLIDES`, `CHART_AO_CORPUS_DIR_FINANCE_EN`, and
+`CHART_AO_CORPUS_DIR_PHARMACEUTICALS` to the directories containing `corpus.json`.
+Expected page counts are 1,963, 2,942 and 2,313, respectively.
+
+Embedding weights and default directory names:
+
+| Backend | Default directory under `models/` | Third-party model |
+|---|---|---|
+| jina_nano | jinaai--jina-embeddings-v5-omni-nano | https://huggingface.co/jinaai/jina-embeddings-v5-omni-nano |
+| jina_small | jinaai--jina-embeddings-v5-omni-small | https://huggingface.co/jinaai/jina-embeddings-v5-omni-small |
+| qwen3_vl_2b | Qwen3-VL-Embedding-2B | https://huggingface.co/Qwen/Qwen3-VL-Embedding-2B |
+
+Override the weight root with `CHART_EMBED_MODEL_ROOT` or set the individual
+`CHART_EMBED_MODEL_DIR_<BACKEND>` variables. The original index preparation
+settings are retained, including chunk overlap; do not change them when comparing
+with recorded measurements.
+
+Build all 12 text and 3 image indexes for one dataset:
 
 ```bash
-bash scripts/run.sh --validate-only
+DATASET=techslides DEVICE=cuda bash scripts/build_all_indexes.sh
 ```
 
-For index-building options, run `python scripts/build_ao_dataset_index.py --help`.
+Use the same command with `DATASET=finance_en` or `DATASET=pharmaceuticals`.
+The helper uses the same default index prefixes as the search code; optional
+`CHART_INDEX_PREFIX_<DATASET>` overrides must agree in both steps. For chunks
+64, 128 and 256, the text index name includes `_c64`, `_c128` or `_c256`; chunk
+512 and the image indexes use the base prefix. The wrapper prepares indexes
+only; it does not perform a search or invoke the judge.
 
-### 3. Run CHART
+Validate prepared data and indexes, then run a search:
 
 ```bash
-DATASET=techslides POLICIES=jit_no_rules SEEDS=20 STEPS=25 bash scripts/run.sh
+DATASET=techslides bash scripts/run.sh --validate-only
+DATASET=techslides POLICIES=jit SEEDS=20 STEPS=25 bash scripts/run.sh
 ```
 
-`jit_no_rules` runs CHART; `jit` is the rule-augmented ablation.
-
-`DATASET` selects the collection; an empty `POLICIES` runs all six strategies. `SEEDS` sets repeats and `STEPS` sets decisions after initialization. Use `TEXT_TOPK`, `IMAGE_TOPK`, `CHUNKS`, and `BACKENDS` to narrow the search space; see [the frozen configuration](configs/definitive_runs.json).
-
-## 📂 Data and indexes
-
-| Dataset | Document pages | Included evaluation subset |
-| --- | ---: | --- |
-| `pharmaceuticals` | 2,313 | [`qa_screened50_from_200.json`](datasets/ao_ready_v1_subsets/pharmaceuticals/qa_screened50_from_200.json) |
-| `finance_en` | 2,942 | [`qa_screened50_from_179.json`](datasets/ao_ready_v1_subsets/finance_en/qa_screened50_from_179.json) |
-| `techslides` | 1,963 | [`qa_screened50_from_200.json`](datasets/ao_ready_v1_subsets/techslides/qa_screened50_from_200.json) |
-
-Each subset has 50 questions with reference answers. Provide `corpus.json` and its image files, then set `CHART_AO_CORPUS_ROOT` or a dataset-specific `CHART_AO_CORPUS_DIR_*` in `.env`. Set `CHART_INDEX_PREFIX_*` if index names differ. Follow the corpus publishers' licenses.
+An empty `POLICIES` runs all five methods. `SEEDS` controls repetitions and `STEPS`
+counts decisions after the five initial observations. `scripts/run_search.sh`
+launches the frozen protocol on a configured Linux host. Model calls can incur
+charges. The validation step needs the corpus and Elasticsearch but does not
+invoke the judge.
 
 ## 🔁 Reproducibility
 
-`configs/definitive_runs.json` records the frozen 20-seed protocol. Run outputs and caches are generated locally and are not included in the repository. Use `scripts/run_search.sh` for the frozen search setup.
+Historical result records use `jit_no_rules` for the selector presented as CHART.
+In the final source entry point it is named `jit`. The historical rule-augmented
+`jit` is not an additional method in the five-method main comparison. The legacy
+field `mean_jev_support` contains the composite RDS reward in this entry point. The
+`scales` metadata now names the choices actually defined in `rds_reward.py`; the
+old configuration labels remain under `historical_metadata_scale_labels` for
+provenance. This documentation correction does not alter the judge implementation
+or checkpoint records.
+See `results/PROVENANCE.json` for the mapping used in the exported records.
+
+The retained LLM baseline prompt includes historical pharmaceuticals/support
+wording. Its numerical feedback is the same composite RDS as the other policies.
+Prompts were not retuned when assembling this supplementary archive. Changing
+prompts or judge settings defines a different experiment.
 
 ## 🗺️ Code map
 
@@ -156,9 +237,12 @@ chart/
 scripts/
 ├── run.sh                Configurable search
 ├── run_search.sh         Frozen-protocol search
-└── build_ao_dataset_index.py
+├── build_all_indexes.sh  Prepare the 15 indexes for a dataset
+├── build_ao_dataset_index.py
+└── verify_results.py     Verify recorded checkpoint statistics
 configs/definitive_runs.json
 datasets/ao_ready_v1_subsets/
+results/                  Recorded checkpoints, summaries, and provenance
 assets/                   Framework, results, and demo media
 ```
 

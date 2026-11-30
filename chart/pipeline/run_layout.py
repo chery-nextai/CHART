@@ -14,7 +14,7 @@
             seed_00/                # 第 1 个种子样本
                 seed.json           # {"index": 0, "seed": 67, "repeat": 1, ...}
                 repeat_summary.json
-                jit/  jit_no_rules/  random/  llm/  coordinate_descent/  tpe/
+                jit/  random/  llm/  coordinate_descent/  tpe/
             seed_01/                # 第 2 个种子样本
             ...
 

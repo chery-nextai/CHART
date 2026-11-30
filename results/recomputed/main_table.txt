@@ -1,0 +1,13 @@
+CHART: recorded 20-seed macro-average best-so-far RDS
+Means +/- sample standard deviations (n=20); equal domain weight within seed.
+
+Method                @10                 @15                 @20                 @25                 @30                
+CHART                 0.721367 +/- 0.006699 0.726221 +/- 0.003372 0.728974 +/- 0.002993 0.730717 +/- 0.002184 0.731822 +/- 0.001511
+Coordinate descent    0.716566 +/- 0.014532 0.722584 +/- 0.011383 0.726731 +/- 0.009681 0.729593 +/- 0.005467 0.730488 +/- 0.004384
+TPE                   0.711319 +/- 0.010255 0.720494 +/- 0.006197 0.724267 +/- 0.004598 0.726312 +/- 0.004540 0.728204 +/- 0.003424
+LLM controller        0.715124 +/- 0.010629 0.719817 +/- 0.008030 0.722574 +/- 0.005840 0.723844 +/- 0.005405 0.724334 +/- 0.005036
+Random                0.711319 +/- 0.010255 0.713708 +/- 0.009451 0.717633 +/- 0.007544 0.718993 +/- 0.006924 0.719458 +/- 0.006866
+
+Verification passed: 1,500 recorded checkpoints, 75 dataset-level summaries,
+25 paired macro-average summaries, and best-so-far monotonicity.
+This checks recorded statistics; it does not rerun online search or judge calls.

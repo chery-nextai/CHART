@@ -1,0 +1,56 @@
+{
+  "metric": "Best-so-far RDS at five reported configuration-evaluation budgets",
+  "datasets": [
+    "pharmaceuticals",
+    "finance_en",
+    "techslides"
+  ],
+  "paired_seed_order": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    0,
+    1,
+    2,
+    42,
+    777,
+    2024,
+    123,
+    13,
+    99,
+    100,
+    314,
+    75,
+    76,
+    80
+  ],
+  "checkpoints": [
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "methods": [
+    "CHART",
+    "Coordinate descent",
+    "TPE",
+    "LLM controller",
+    "Random"
+  ],
+  "original_policy_mapping": {
+    "CHART": "jit_no_rules",
+    "Coordinate descent": "coordinate_descent",
+    "TPE": "tpe",
+    "LLM controller": "llm",
+    "Random": "random"
+  },
+  "submission_entry_point_mapping": "The final code names the no-rules, single-step selector jit. It corresponds to the recorded jit_no_rules policy, not the historical rule-augmented jit.",
+  "aggregation": "Equal dataset weight within each matched seed, then mean and sample standard deviation across 20 seeds (ddof=1).",
+  "recorded_checkpoint_source_sha256": "bed9ed0ee650b26461be7a619ae70029519c6628d0f15633aba86b42e05a273c",
+  "source_measurement_sha256": "2e2c69f2a79c4ab7f95cf584f7eb5ec5ddf232c54dd461f94814f3343b333dce",
+  "scope": "Recorded checkpoint scores, not complete evaluation trajectories or a 288-configuration reward oracle. Offline verification recomputes reported statistics; it does not rerun search or establish fresh model evaluations."
+}

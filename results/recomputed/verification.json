@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checkpoint_rows": 1500,
+  "paired_seeds": 20,
+  "dataset_summaries": 75,
+  "macro_summaries": 25,
+  "tolerance": 1e-12,
+  "external_calls": 0
+}

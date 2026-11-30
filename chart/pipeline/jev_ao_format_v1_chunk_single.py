@@ -75,7 +75,7 @@ DEFAULT_SEED_OFFSETS = {
 # 本地 ES 端口按数据集分开（其余数据集走 29200）。
 DEFAULT_ES_URLS = {"pharmaceuticals": "http://127.0.0.1:19200"}
 FALLBACK_ES_URL = "http://127.0.0.1:29200"
-# 定版题集子集目录：<repo>/datasets/ao_ready_v1_subsets/<dataset>/qa_screened50_from_*.json
+# 定版题集子集目录：<repo>/datasets/ao_ready_v1_subsets/<dataset>/qa_screened50.json
 QA_SUBSET_DIR = "ao_ready_v1_subsets"
 
 
@@ -252,7 +252,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--index-prefix", default=None)
     parser.add_argument("--qa-file", default=None,
                         help="题集（相对数据集目录或绝对路径）；留空优先用"
-                             " datasets/ao_ready_v1_subsets/<数据集>/qa_screened50_from_*.json，"
+                             " datasets/ao_ready_v1_subsets/<数据集>/qa_screened50.json，"
                              "没有再退回该数据集自带的 QA 文件")
     parser.add_argument("--run-id", default=None)
     parser.add_argument("--runs-dir", default=str(PROJECT / "runs"))
@@ -351,10 +351,10 @@ def main() -> None:
     dataset_dir: Path = spec["dataset_dir"]
     prefix: str = spec["index_prefix"]
 
-    # 题集留空时优先用定版子集（qa_screened50_from_*.json），没有再退回数据集自带 QA。
+    # 题集留空时优先用定版子集（qa_screened50.json），没有再退回数据集自带 QA。
     if not args.qa_file:
         subset_dir = PROJECT / "datasets" / QA_SUBSET_DIR / spec["name"]
-        subsets = sorted(subset_dir.glob("qa_screened50_from_*.json")) if subset_dir.is_dir() else []
+        subsets = sorted(subset_dir.glob("qa_screened50.json")) if subset_dir.is_dir() else []
         if subsets:
             spec["qa_file"] = str(subsets[0])
             LOG.info("题集取自定版子集 %s", subsets[0])
@@ -561,8 +561,7 @@ def main() -> None:
                 f"决策粒度改为每轮 1 个：{step_mapping}。"
                 "单点 JIT 口径：每步取 utility 最高者，原 5 槽里的探索槽（最大化到最近"
                 "观测点距离）与安全随机槽在单点模式下不存在，探索性只剩 utility 内的 "
-                "EXPLORE_LAMBDA 距离项——jit 与 jit_no_rules 的差异因此被压缩到只剩语义"
-                "规则修正项，解读时必须按此口径说明。"
+                "EXPLORE_LAMBDA 距离项——jit 不含语义规则修正项，解读时必须按此口径说明。"
                 "坐标下降/Tpe 的批量语义随之变化：每步只走一个近邻 / 每步一次 TPE 采样，"
                 "但两臂的配置总数与随机起步份数不变。"
                 "缓存复用：同 sample_hash / 同空间版本的配置评分直接沿用同一分数，"
